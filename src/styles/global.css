@@ -286,3 +286,122 @@ padding:42px 6.5vw;display:flex;justify-content:space-between;align-items:end
     color: #080807;
   }
 }
+/* DUM PIVA — MOBILE WIDTH FIX */
+
+@media (max-width: 1100px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .site-header {
+    width: 100%;
+    min-width: 0;
+    height: 72px;
+    padding: 0 5vw;
+  }
+
+  .brand {
+    flex-shrink: 0;
+  }
+
+  .desktop-nav,
+  .header-cta {
+    display: none !important;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .mobile-nav {
+    display: none;
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobile-nav.is-open {
+    display: grid;
+  }
+
+  .hero {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding-left: 7vw;
+    padding-right: 7vw;
+  }
+
+  .hero-content {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero-logo {
+    width: min(100%, 340px);
+    max-width: 100%;
+    padding: 7px;
+  }
+
+  .hero-logo img {
+    width: 100%;
+    max-width: 100%;
+    max-height: 115px;
+    object-fit: contain;
+  }
+
+  .hero h1 {
+    overflow-wrap: break-word;
+    font-size: clamp(58px, 12vw, 100px);
+  }
+
+  .hero-lead {
+    max-width: 100%;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .section-wrap,
+  .feature-section,
+  .food-section,
+  .visit-section,
+  .site-footer,
+  .menu-section,
+  .menu-hero {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .manifesto-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .feature-section,
+  .food-section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .menu-item {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  .menu-item strong {
+    white-space: nowrap;
+  }
+
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+}
+
