@@ -1,31 +1,65 @@
 ---
 import '../styles/global.css';
-const { title = 'Dům Piva | Praha Vinohrady', description = '30 piv na čepu a poctivé jídlo. Dům Piva, Americká 43, Praha Vinohrady.' } = Astro.props;
+const {
+  title = 'Dům Piva — Svět dobrého piva',
+  description = '30 piv na čepu, poctivé jídlo a dobrá atmosféra. Dům Piva, Americká 43, Praha 2 – Vinohrady.'
+} = Astro.props;
 ---
 <!doctype html>
 <html lang="cs">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
-    <meta name="theme-color" content="#14251e" />
-    <title>{title}</title>
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="/" aria-label="Dům Piva – úvod">DŮM <span>PIVA</span></a>
-      <nav aria-label="Hlavní navigace">
-        <a href="/#nabidka">Nabídka</a>
-        <a href="/menu">Menu</a>
-        <a href="/#kontakt">Kontakt</a>
-      </nav>
-      <a class="header-cta" href="/menu">Zobrazit menu <span>↗</span></a>
-    </header>
-    <main><slot /></main>
-    <footer class="site-footer">
-      <a class="brand" href="/">DŮM <span>PIVA</span></a>
-      <p>Americká 43 · Praha 2 – Vinohrady</p>
-      <small>© {new Date().getFullYear()} Dům Piva</small>
-    </footer>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#030303" />
+  <title>{title}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <span class="brand-mark">DP</span>
+      <span class="brand-word">DŮM <i>PIVA</i><small>SVĚT DOBRÉHO PIVA</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="/#pivo">PIVO</a>
+      <a href="/#jidlo">JÍDLO</a>
+      <a href="/menu">NÁPOJOVÝ LÍSTEK</a>
+      <a href="/#kontakt">KONTAKT</a>
+    </nav>
+    <a class="header-cta" href="/menu">PROHLÉDNOUT MENU ↗</a>
+    <button class="mobile-menu-toggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
+  </header>
+  <nav class="mobile-nav">
+    <a href="/#pivo">Pivo</a>
+    <a href="/#jidlo">Jídlo</a>
+    <a href="/menu">Nápojový lístek</a>
+    <a href="/#kontakt">Kontakt</a>
+  </nav>
+  <main><slot /></main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="/">
+        <span class="brand-mark">DP</span>
+        <span class="brand-word">DŮM <i>PIVA</i><small>SVĚT DOBRÉHO PIVA</small></span>
+      </a>
+      <p>Poctivé pivo. Dobré jídlo. Vinohradská atmosféra.</p>
+    </div>
+    <div class="footer-meta">
+      <span>AMERICKÁ 43 · PRAHA 2</span>
+      <span>© {new Date().getFullYear()} DŮM PIVA</span>
+    </div>
+  </footer>
+  <script>
+    const toggle = document.querySelector('.mobile-menu-toggle');
+    const nav = document.querySelector('.mobile-nav');
+    toggle?.addEventListener('click', () => {
+      const open = nav?.classList.toggle('is-open') ?? false;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '×' : '☰';
+    });
+  </script>
+</body>
 </html>
