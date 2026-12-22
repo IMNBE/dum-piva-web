@@ -1,1 +1,32 @@
 
+name: Unpack website project
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "dum-piva-web-starter.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract project
+        run: |
+          unzip -o dum-piva-web-starter.zip
+          cp -R dum-piva-web/. .
+          rm -rf dum-piva-web
+          rm dum-piva-web-starter.zip
+
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add Dům Piva website project"
+          git push
