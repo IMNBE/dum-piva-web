@@ -3,9 +3,10 @@ name: Unpack website project
 
 on:
   workflow_dispatch:
-  push:
+    push:
     paths:
       - "dum-piva-web-starter.zip"
+      - ".github/workflows/unpack.yml"
 
 permissions:
   contents: write
