@@ -3,26 +3,63 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import site from '../data/site.json';
 ---
 <BaseLayout>
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">PRAHA · VINOHRADY · AMERICKÁ 43</p>
-      <h1>SVĚT<br /><em>DOBRÉHO</em><br />PIVA.</h1>
-      <p class="lead">{site.intro}</p>
-      <div class="hero-actions"><a class="button button-light" href="/menu">Prohlédnout menu <span>↗</span></a><a class="text-link" href="#kontakt">Kde nás najdeš ↓</a></div>
+<section class="hero">
+  <div class="hero-image"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow"><b></b> PRAHA · VINOHRADY · AMERICKÁ 43</p>
+    <p class="hero-kicker">MÍSTO PRO DOBRÉ CHVÍLE</p>
+    <h1>SVĚT<br/><em>DOBRÉHO</em><br/>PIVA.</h1>
+    <p class="hero-lead">30 piv na čepu. Poctivé jídlo. Atmosféra, která má svůj charakter.</p>
+    <div class="hero-actions">
+      <a class="button button-gold" href="/menu">PROHLÉDNOUT MENU ↗</a>
+      <a class="scroll-link" href="#pivo">PROZKOUMAT DŮM ↓</a>
     </div>
-    <div class="hero-art" role="img" aria-label="Atmosférická ilustrace zlatého piva ve sklenici">
-      <div class="sun"></div><div class="glass"><div class="beer"></div><div class="foam"></div></div>
-      <span class="art-caption">ČERSTVĚ ČEPOVÁNO<br />S CHUTÍ A CHARAKTEREM</span>
+  </div>
+  <div class="hero-side-note">DŮM PIVA — EST. PRAHA</div>
+  <div class="hero-index"><span>01</span> / 04</div>
+</section>
+<section class="manifesto section-wrap">
+  <div class="section-label"><span>01</span><i></i> NÁŠ PŘÍSTUP</div>
+  <div class="manifesto-grid">
+    <h2>VÍC NEŽ JEN<br/><em>DALŠÍ PIVNICE.</em></h2>
+    <div class="manifesto-copy">
+      <p>Věříme v dobré pivo, poctivé jídlo a místa, kde se lidé potkávají. Bez zbytečných řečí. S chutí, která zůstane.</p>
+      <a class="line-link" href="/menu">POZNEJ NAŠI NABÍDKU ↗</a>
     </div>
-    <div class="hero-bottom"><span>POCTIVÉ PIVO</span><span>POCTIVÉ JÍDLO</span><span>DOBRÁ SPOLEČNOST</span></div>
-  </section>
-  <section class="intro-section" id="nabidka">
-    <p class="eyebrow">VÍTEJ V DOMĚ PIVA</p>
-    <div class="intro-grid"><h2>Místo, kde<br /><em>to žije.</em></h2><div><p>Výběr piv, na který je spoleh. Jídlo, které patří na stůl. A atmosféra, kvůli které se zdržíš o sklenici déle.</p><a class="under-link" href="/menu">Prozkoumat naši nabídku <span>↗</span></a></div></div>
-  </section>
-  <section class="feature-grid">
-    <article class="feature feature-beer"><p class="eyebrow">01 / NA ČEPU</p><h3>30 piv.<br /><em>Nekonečno chutí.</em></h3><p>Od poctivých ležáků po zajímavé pivní speciály.</p><a href="/menu#pivo">Nápojový lístek ↗</a></article>
-    <article class="feature feature-food"><p class="eyebrow">02 / Z KUCHYNĚ</p><h3>Poctivě.<br /><em>Bez zkratek.</em></h3><p>Oblíbené hospodské klasiky i něco navíc.</p><a href="/menu#jidlo">Jídelní lístek ↗</a></article>
-  </section>
-  <section class="contact-section" id="kontakt"><div><p class="eyebrow">STAV SE NA JEDNO</p><h2>Najdeš nás<br /><em>na Vinohradech.</em></h2><p>{site.address}</p></div><div class="contact-card"><span class="contact-mark">DP.</span><p>Dům Piva</p><p>{site.address}</p><a class="button button-light" href="https://www.google.com/maps/search/?api=1&query=Americk%C3%A1+43+Praha">Navigovat k nám ↗</a></div></section>
+  </div>
+</section>
+<section class="feature-section" id="pivo">
+  <div class="feature-photo"></div>
+  <div class="feature-copy">
+    <div class="section-label"><span>02</span><i></i> NA ČEPU</div>
+    <p class="feature-number">30</p>
+    <h2>PIV.<br/><em>KAŽDÉ S CHARAKTEREM.</em></h2>
+    <p>Od poctivých ležáků až po pivní speciály. Objevuj nové chutě a najdi si svého favorita.</p>
+    <a class="line-link" href="/menu#pivo">PIVNÍ LÍSTEK ↗</a>
+  </div>
+</section>
+<section class="food-section" id="jidlo">
+  <div class="food-copy">
+    <div class="section-label"><span>03</span><i></i> Z NAŠÍ KUCHYNĚ</div>
+    <h2>POCTIVĚ.<br/><em>BEZ ZKRATEK.</em></h2>
+    <p>Hospodské klasiky, burgery, saláty a jídla, která k dobrému pivu prostě patří.</p>
+    <a class="line-link" href="/menu#jidlo">JÍDELNÍ LÍSTEK ↗</a>
+  </div>
+  <div class="food-photo"></div>
+</section>
+<section class="visit-section" id="kontakt">
+  <div class="visit-image"></div>
+  <div class="visit-content">
+    <div class="section-label"><span>04</span><i></i> NAJDEŠ NÁS</div>
+    <p class="eyebrow">DŮM PIVA · VINOHRADY</p>
+    <h2>TAK SE<br/><em>STAV.</em></h2>
+    <p class="visit-address">{site.address}</p>
+    <a class="button button-gold" href="https://www.google.com/maps/search/?api=1&query=Americk%C3%A1+43+Praha" target="_blank" rel="noreferrer">NAVIGOVAT K NÁM ↗</a>
+    <p>
+      <a class="visit-phone" href="tel:+420722752642">722 752 642</a>
+      <a class="visit-instagram" href="https://www.instagram.com/dum_piva/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+    </p>
+  </div>
+</section>
 </BaseLayout>
