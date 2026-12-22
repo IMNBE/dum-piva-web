@@ -170,3 +170,32 @@ padding:42px 6.5vw;display:flex;justify-content:space-between;align-items:end
 .menu-item h4{font-size:13px}
 .language-switch{padding:16px 8vw 0}
 }
+/* DUM PIVA HERO LOGO */
+.hero-logo {
+  width: min(100%, 560px);
+  margin: 0 0 28px;
+  padding: 10px;
+  background: #f5f4ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .hero-logo {
+    width: min(100%, 340px);
+    margin-bottom: 24px;
+    padding: 7px;
+  }
+
+  .hero-kicker {
+    margin-top: 25px;
+  }
+}
