@@ -1,16 +1,1530 @@
 {
   "food": [
-    { "name": "Grilovaný kuřecí steak s vařeným bramborem", "description": "200 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
-    { "name": "Vepřová BBQ žebra s oblohou", "description": "500 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
-    { "name": "Kuřecí řízek s vařeným bramborem", "description": "200 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
-    { "name": "Vepřové koleno s oblohou", "description": "750 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
-    { "name": "Grilovaná klobása s oblohou", "description": "200 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
-    { "name": "Kuřecí křídla", "description": "", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
-    { "name": "Caesar salát vegetarián", "description": "Římský salát, parmezán, krutony, dresink", "price": null, "category": "Saláty", "available": true, "allergens": [] },
-    { "name": "Kuřecí Caesar salát", "description": "100 g grilovaného kuřete, slanina, římský salát, parmezán, krutony, dresink", "price": null, "category": "Saláty", "available": true, "allergens": [] },
-    { "name": "Řecký salát", "description": "Rajčata, okurky, cibule, feta, olivy, oregano", "price": null, "category": "Saláty", "available": true, "allergens": [] },
-    { "name": "Míchaný salát", "description": "", "price": null, "category": "Saláty", "available": true, "allergens": [] }
+    {
+      "name": "Utopenec",
+      "nameEn": "Pickled Czech Sausage",
+      "description": "",
+      "descriptionEn": "",
+      "price": 111,
+      "category": "Předkrmy",
+      "categoryEn": "Starters",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Nakládaný hermelín",
+      "nameEn": "Marinated Hermelín Cheese",
+      "description": "",
+      "descriptionEn": "",
+      "price": 129,
+      "category": "Předkrmy",
+      "categoryEn": "Starters",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Kuřecí stripsy",
+      "nameEn": "Chicken Strips",
+      "description": "",
+      "descriptionEn": "",
+      "price": 189,
+      "category": "Předkrmy",
+      "categoryEn": "Starters",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Sýrové nugetky",
+      "nameEn": "Cheese Nuggets",
+      "description": "",
+      "descriptionEn": "",
+      "price": 189,
+      "category": "Předkrmy",
+      "categoryEn": "Starters",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Smažené cibulové kroužky",
+      "nameEn": "Crispy Onion Rings",
+      "description": "",
+      "descriptionEn": "",
+      "price": 159,
+      "category": "Předkrmy",
+      "categoryEn": "Starters",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Hranolky",
+      "nameEn": "French Fries",
+      "description": "",
+      "descriptionEn": "",
+      "price": 129,
+      "category": "Předkrmy",
+      "categoryEn": "Starters",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Hranolky XXL",
+      "nameEn": "French Fries XXL",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Předkrmy",
+      "categoryEn": "Starters",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Grilovaný kuřecí steak s vařeným bramborem",
+      "nameEn": "Grilled Chicken Steak with Boiled Potatoes",
+      "description": "200 g grilovaného prsního steaku s bylinkovou omáčkou a vařeným bramborem",
+      "descriptionEn": "200 g grilled chicken breast steak with herb sauce and boiled potatoes",
+      "price": 235,
+      "category": "Hlavní jídla",
+      "categoryEn": "Main Courses",
+      "available": true,
+      "allergens": [
+        1,
+        7
+      ],
+      "allergensConfirmed": true,
+      "weight": 200
+    },
+    {
+      "name": "Vepřová BBQ žebra s oblohou",
+      "nameEn": "Pork BBQ Ribs with Garnish",
+      "description": "500 g vepřových žeber marinovaných v BBQ omáčce, podávaných s chlebem, křenem, nakládanou okurkou a hořčicí",
+      "descriptionEn": "500 g pork ribs marinated in BBQ sauce, served with bread, horseradish, pickled cucumber and mustard",
+      "price": 285,
+      "category": "Hlavní jídla",
+      "categoryEn": "Main Courses",
+      "available": true,
+      "allergens": [
+        1,
+        6,
+        9,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 500
+    },
+    {
+      "name": "Kuřecí řízek s vařeným bramborem",
+      "nameEn": "Chicken Schnitzel with Boiled Potatoes",
+      "description": "200 g kuřecích prsních řízků, podávaných s vařeným bramborem a citronem navrchu",
+      "descriptionEn": "200 g chicken breast schnitzel served with boiled potatoes and lemon",
+      "price": 279,
+      "category": "Hlavní jídla",
+      "categoryEn": "Main Courses",
+      "available": true,
+      "allergens": [
+        1,
+        3
+      ],
+      "allergensConfirmed": true,
+      "weight": 200
+    },
+    {
+      "name": "Vepřové koleno s oblohou",
+      "nameEn": "Pork Knuckle with Garnish",
+      "description": "750 g vepřového kolena, podávaného s křenem, hořčicí, nakládanou okurkou a chlebem",
+      "descriptionEn": "750 g pork knuckle served with horseradish, mustard, pickled cucumber and bread",
+      "price": 329,
+      "category": "Hlavní jídla",
+      "categoryEn": "Main Courses",
+      "available": true,
+      "allergens": [
+        1,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 750
+    },
+    {
+      "name": "Grilovaná klobása s oblohou",
+      "nameEn": "Grilled Sausage with Garnish",
+      "description": "200 g pikantní české klobásy, podávané s hořčicí, křenem a chlebem",
+      "descriptionEn": "200 g spicy Czech sausage served with mustard, horseradish and bread",
+      "price": 259,
+      "category": "Hlavní jídla",
+      "categoryEn": "Main Courses",
+      "available": true,
+      "allergens": [
+        1,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 200
+    },
+    {
+      "name": "Kuřecí křídla",
+      "nameEn": "Chicken Wings",
+      "description": "400 g kuřecích křídel v BBQ omáčce, posypané sezamem, podávané s dipem z modrého sýra, korejskou mrkví a celerovými paličkami",
+      "descriptionEn": "400 g chicken wings in BBQ sauce, sprinkled with sesame seeds and served with blue cheese dip, Korean-style carrots and celery sticks",
+      "price": 209,
+      "category": "Hlavní jídla",
+      "categoryEn": "Main Courses",
+      "available": true,
+      "allergens": [
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "allergensConfirmed": true,
+      "weight": 400
+    },
+    {
+      "name": "Domácí smažené sýrové trojhránky s vařeným bramborem",
+      "nameEn": "Homemade Fried Cheese Triangles with Boiled Potatoes",
+      "description": "150 g domácího smažáku ze 40% goudy, ve dvou trojhránkách, podávané s vařeným bramborem",
+      "descriptionEn": "150 g homemade fried cheese made with 40% Gouda, served as two crispy triangles with boiled potatoes",
+      "price": 245,
+      "category": "Hlavní jídla",
+      "categoryEn": "Main Courses",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        7
+      ],
+      "allergensConfirmed": true,
+      "weight": 150
+    },
+    {
+      "name": "Caesar salát vegetarián",
+      "nameEn": "Vegetarian Caesar Salad",
+      "description": "Římský salát, parmezán, krutony, dresink",
+      "descriptionEn": "Romaine lettuce, Parmesan, croutons and Caesar dressing",
+      "price": 215,
+      "category": "Saláty",
+      "categoryEn": "Salads",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        4,
+        7,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": null
+    },
+    {
+      "name": "Kuřecí Caesar salát",
+      "nameEn": "Chicken Caesar Salad",
+      "description": "100 g grilovaného kuřete, slaniny, římského salátu, parmazánu, krutonů a dresinku",
+      "descriptionEn": "100 g grilled chicken, bacon, romaine lettuce, Parmesan, croutons and Caesar dressing",
+      "price": 245,
+      "category": "Saláty",
+      "categoryEn": "Salads",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        4,
+        7,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": null
+    },
+    {
+      "name": "Řecký salát",
+      "nameEn": "Greek Salad",
+      "description": "Rajčata, okurky, cibule, sýr feta, olivy a oregano",
+      "descriptionEn": "Tomatoes, cucumber, onion, feta cheese, olives and oregano",
+      "price": 215,
+      "category": "Saláty",
+      "categoryEn": "Salads",
+      "available": true,
+      "allergens": [
+        7
+      ],
+      "allergensConfirmed": true,
+      "weight": null
+    },
+    {
+      "name": "Míchaný salát",
+      "nameEn": "Mixed Salad",
+      "description": "Mix čerstvých salátů a zeleniny",
+      "descriptionEn": "A mix of fresh salads and vegetables",
+      "price": 195,
+      "category": "Saláty",
+      "categoryEn": "Salads",
+      "available": true,
+      "allergens": [],
+      "allergensConfirmed": false,
+      "weight": null
+    },
+    {
+      "name": "Klasický cheeseburger",
+      "nameEn": "Classic Cheeseburger",
+      "description": "180 g hovězího masa, vyprážená slanina, plátek cheddaru, nakládaná okurka, cibule, salátkem a burgerovou omáčkou, vše v domácí bulce z černého piva",
+      "descriptionEn": "180 g beef patty, crispy bacon, Cheddar, pickled cucumber, onion, lettuce and burger sauce in a homemade dark beer bun",
+      "price": 289,
+      "category": "Burgery",
+      "categoryEn": "Burgers",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        7,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 180
+    },
+    {
+      "name": "Smažený kuřecí burger",
+      "nameEn": "Crispy Chicken Burger",
+      "description": "180 g smaženého prsního řízku, salátek, plátek rajčete, cibule, burgerová omáčka, vše v domácí bulce z černého piva",
+      "descriptionEn": "180 g crispy fried chicken breast, lettuce, tomato, onion and burger sauce in a homemade dark beer bun",
+      "price": 279,
+      "category": "Burgery",
+      "categoryEn": "Burgers",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 180
+    },
+    {
+      "name": "Burger z vepřového trhaného",
+      "nameEn": "Pulled Pork Burger",
+      "description": "150 g trhaného vepřového masa, plátek cheddaru, salátek, nakládaná okurka, cibule a burgerová omáčka, vše v domácí bulce z černého piva",
+      "descriptionEn": "150 g pulled pork, Cheddar, lettuce, pickled cucumber, onion and burger sauce in a homemade dark beer bun",
+      "price": 289,
+      "category": "Burgery",
+      "categoryEn": "Burgers",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        7,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 150
+    },
+    {
+      "name": "Grilovaný kuřecí burger",
+      "nameEn": "Grilled Chicken Burger",
+      "description": "180 g grilovaného prsního řízku, plátek rajčete, cibule, salátek a burgerová omáčka, vše v domácí bulce z černého piva",
+      "descriptionEn": "180 g grilled chicken breast, tomato, onion, lettuce and burger sauce in a homemade dark beer bun",
+      "price": 289,
+      "category": "Burgery",
+      "categoryEn": "Burgers",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 180
+    },
+    {
+      "name": "Pikantní BBQ burger",
+      "nameEn": "Spicy BBQ Burger",
+      "description": "180 g hovězího masa, jalapeños, vyprážená slanina, plátek cheddaru, nakládaná okurka, cibule, salátek, plátek rajčete a burgerová omáčka, vše v domácí bulce z černého piva",
+      "descriptionEn": "180 g beef patty, jalapeños, crispy bacon, Cheddar, pickled cucumber, onion, lettuce, tomato and burger sauce in a homemade dark beer bun",
+      "price": 309,
+      "category": "Burgery",
+      "categoryEn": "Burgers",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        7,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 180
+    },
+    {
+      "name": "Smažák burger",
+      "nameEn": "Fried Cheese Burger",
+      "description": "75 g smaženého sýra – Gouda 48 %, salátek, plátek rajčete, červená cibulka, domácí tatarka a kdo má rád, tak i s brusinkovým džemem, vše v naší domácí bulce z černého piva",
+      "descriptionEn": "75 g fried Gouda cheese (48%), lettuce, tomato, red onion, homemade tartar sauce and, if you like, cranberry jam, in our homemade dark beer bun",
+      "price": 229,
+      "category": "Burgery",
+      "categoryEn": "Burgers",
+      "available": true,
+      "allergens": [
+        1,
+        3,
+        7,
+        10
+      ],
+      "allergensConfirmed": true,
+      "weight": 75
+    }
   ],
-  "beer": [],
-  "otherDrinks": []
+  "beer": [
+    {
+      "name": "30 piv na čepu / lahvová piva",
+      "nameEn": "30 Beers on Tap / Bottled Beer",
+      "description": "Aktuální nabídku piv zobrazíte po naskenování QR kódu nebo vám ji sdělí obsluha.",
+      "descriptionEn": "Scan the QR code for the current beer selection, or ask our staff.",
+      "price": null,
+      "category": "Pivní nabídka",
+      "categoryEn": "Beer Selection",
+      "available": true
+    }
+  ],
+  "otherDrinks": [
+    {
+      "name": "Tanqueray Gin 43,1 %",
+      "nameEn": "Tanqueray Gin 43.1%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 130,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Tanqueray Gin Sevilla 41,3 %",
+      "nameEn": "Tanqueray Gin Sevilla 41.3%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 125,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Hendrick's Gin",
+      "nameEn": "Hendrick's Gin",
+      "description": "",
+      "descriptionEn": "",
+      "price": 125,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Endorphin Gin",
+      "nameEn": "Endorphin Gin",
+      "description": "",
+      "descriptionEn": "",
+      "price": 125,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Bombay Sapphire",
+      "nameEn": "Bombay Sapphire",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Beefeater Gin",
+      "nameEn": "Beefeater Gin",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Elit Vodka Stolichnaya",
+      "nameEn": "Elit Vodka Stolichnaya",
+      "description": "",
+      "descriptionEn": "",
+      "price": 135,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Russian Standard Vodka",
+      "nameEn": "Russian Standard Vodka",
+      "description": "",
+      "descriptionEn": "",
+      "price": 95,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Finlandia Flavoured Vodka",
+      "nameEn": "Finlandia Flavoured Vodka",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Amundsen Vodka",
+      "nameEn": "Amundsen Vodka",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Absolut Vodka",
+      "nameEn": "Absolut Vodka",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Gin & vodka",
+      "categoryEn": "Gin & Vodka",
+      "available": true
+    },
+    {
+      "name": "Bloody Mary",
+      "nameEn": "Bloody Mary",
+      "description": "",
+      "descriptionEn": "",
+      "price": 160,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Kamikaze Shot",
+      "nameEn": "Kamikaze Shot",
+      "description": "",
+      "descriptionEn": "",
+      "price": 160,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Daiquiri",
+      "nameEn": "Daiquiri",
+      "description": "",
+      "descriptionEn": "",
+      "price": 189,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Margarita",
+      "nameEn": "Margarita",
+      "description": "",
+      "descriptionEn": "",
+      "price": 189,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "B52",
+      "nameEn": "B52",
+      "description": "",
+      "descriptionEn": "",
+      "price": 119,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Mai Tai",
+      "nameEn": "Mai Tai",
+      "description": "",
+      "descriptionEn": "",
+      "price": 199,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Cuba Libre",
+      "nameEn": "Cuba Libre",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Piña Colada",
+      "nameEn": "Piña Colada",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Cosmopolitan",
+      "nameEn": "Cosmopolitan",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Long Island Ice Tea",
+      "nameEn": "Long Island Iced Tea",
+      "description": "",
+      "descriptionEn": "",
+      "price": 199,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Sex on the Beach",
+      "nameEn": "Sex on the Beach",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Mojito",
+      "nameEn": "Mojito",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "White Russian",
+      "nameEn": "White Russian",
+      "description": "",
+      "descriptionEn": "",
+      "price": 189,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Negroni",
+      "nameEn": "Negroni",
+      "description": "",
+      "descriptionEn": "",
+      "price": 189,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Martini",
+      "nameEn": "Martini",
+      "description": "",
+      "descriptionEn": "",
+      "price": 179,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Vodka Tonic",
+      "nameEn": "Vodka Tonic",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Gin Tonic",
+      "nameEn": "Gin Tonic",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Aperol Spritz",
+      "nameEn": "Aperol Spritz",
+      "description": "",
+      "descriptionEn": "",
+      "price": 159,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Skinny Bitch",
+      "nameEn": "Skinny Bitch",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Klasické koktejly",
+      "categoryEn": "Classic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Nealkoholický Gin & Tonic",
+      "nameEn": "Non-alcoholic Gin & Tonic",
+      "description": "",
+      "descriptionEn": "",
+      "price": 138,
+      "category": "Nealkoholické koktejly",
+      "categoryEn": "Non-alcoholic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Nealkoholické Mojito",
+      "nameEn": "Non-alcoholic Mojito",
+      "description": "",
+      "descriptionEn": "",
+      "price": 149,
+      "category": "Nealkoholické koktejly",
+      "categoryEn": "Non-alcoholic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Nealko Sex on the Beach",
+      "nameEn": "Non-alcoholic Sex on the Beach",
+      "description": "",
+      "descriptionEn": "",
+      "price": 149,
+      "category": "Nealkoholické koktejly",
+      "categoryEn": "Non-alcoholic Cocktails",
+      "available": true
+    },
+    {
+      "name": "Xmass Morning (Gin Based)",
+      "nameEn": "Xmass Morning (Gin Based)",
+      "description": "",
+      "descriptionEn": "",
+      "price": 219,
+      "category": "Signature koktejly",
+      "categoryEn": "Signature Cocktails",
+      "available": true
+    },
+    {
+      "name": "Xmass Evening (Tatra Tea Based)",
+      "nameEn": "Xmass Evening (Tatra Tea Based)",
+      "description": "",
+      "descriptionEn": "",
+      "price": 219,
+      "category": "Signature koktejly",
+      "categoryEn": "Signature Cocktails",
+      "available": true
+    },
+    {
+      "name": "Bubble Gum Tania",
+      "nameEn": "Bubble Gum Tania",
+      "description": "",
+      "descriptionEn": "",
+      "price": 247,
+      "category": "Signature koktejly",
+      "categoryEn": "Signature Cocktails",
+      "available": true
+    },
+    {
+      "name": "Pivo & pomeranč",
+      "nameEn": "Beer & Orange",
+      "description": "",
+      "descriptionEn": "",
+      "price": 95,
+      "category": "Pivní limonády",
+      "categoryEn": "Beer Lemonades",
+      "available": true
+    },
+    {
+      "name": "Pivo & maracuja",
+      "nameEn": "Beer & Passion Fruit",
+      "description": "",
+      "descriptionEn": "",
+      "price": 95,
+      "category": "Pivní limonády",
+      "categoryEn": "Beer Lemonades",
+      "available": true
+    },
+    {
+      "name": "Pivo & malina",
+      "nameEn": "Beer & Raspberry",
+      "description": "",
+      "descriptionEn": "",
+      "price": 95,
+      "category": "Pivní limonády",
+      "categoryEn": "Beer Lemonades",
+      "available": true
+    },
+    {
+      "name": "Pivo & jahoda",
+      "nameEn": "Beer & Strawberry",
+      "description": "",
+      "descriptionEn": "",
+      "price": 95,
+      "category": "Pivní limonády",
+      "categoryEn": "Beer Lemonades",
+      "available": true
+    },
+    {
+      "name": "Espresso",
+      "nameEn": "Espresso",
+      "description": "",
+      "descriptionEn": "",
+      "price": 69,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Dvojité espresso",
+      "nameEn": "Doppio",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Flat White",
+      "nameEn": "Flat White",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Cappuccino",
+      "nameEn": "Cappuccino",
+      "description": "",
+      "descriptionEn": "",
+      "price": 79,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Irská káva",
+      "nameEn": "Irish Coffee",
+      "description": "",
+      "descriptionEn": "",
+      "price": 159,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Hrnek čaje",
+      "nameEn": "Cup of Tea",
+      "description": "",
+      "descriptionEn": "",
+      "price": 69,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Konvice čaje",
+      "nameEn": "Teapot",
+      "description": "",
+      "descriptionEn": "",
+      "price": 115,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Horká čokoláda",
+      "nameEn": "Hot Chocolate",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Grog",
+      "nameEn": "Grog",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Svařené víno",
+      "nameEn": "Mulled Wine",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Horký Tatra Tea",
+      "nameEn": "Hot Tatra Tea",
+      "description": "",
+      "descriptionEn": "",
+      "price": 140,
+      "category": "Káva / horké nápoje",
+      "categoryEn": "Coffee / Hot Drinks",
+      "available": true
+    },
+    {
+      "name": "Glenmorangie 12YO 40 %",
+      "nameEn": "Glenmorangie 12YO 40%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 179,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Talisker Single Malt 10YO 45,8 %",
+      "nameEn": "Talisker Single Malt 10YO 45.8%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 179,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Bruichladdich T. Classic Laddie",
+      "nameEn": "Bruichladdich T. Classic Laddie",
+      "description": "",
+      "descriptionEn": "",
+      "price": 195,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Jack Daniel's Classic / Honey",
+      "nameEn": "Jack Daniel's Classic / Honey",
+      "description": "",
+      "descriptionEn": "",
+      "price": 125,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Glenfiddich",
+      "nameEn": "Glenfiddich",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Ballantine's",
+      "nameEn": "Ballantine's",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Johnnie Walker Red",
+      "nameEn": "Johnnie Walker Red",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Johnnie Walker Black",
+      "nameEn": "Johnnie Walker Black",
+      "description": "",
+      "descriptionEn": "",
+      "price": 129,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Jameson",
+      "nameEn": "Jameson",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Whiskey",
+      "categoryEn": "Whiskey",
+      "available": true
+    },
+    {
+      "name": "Wild Turkey 101 50,5 %",
+      "nameEn": "Wild Turkey 101 50.5%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Bourbon",
+      "categoryEn": "Bourbon",
+      "available": true
+    },
+    {
+      "name": "Naga Malacca 40 %",
+      "nameEn": "Naga Malacca 40%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 209,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Chairman's Reserve 40 %",
+      "nameEn": "Chairman's Reserve 40%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 209,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Pusser's Gunpowder British Navy",
+      "nameEn": "Pusser's Gunpowder British Navy",
+      "description": "",
+      "descriptionEn": "",
+      "price": 209,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Clement Select Barrel 40 %",
+      "nameEn": "Clement Select Barrel 40%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 209,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Malteco Reserva Añejo 10YO 40 %",
+      "nameEn": "Malteco Reserva Añejo 10YO 40%",
+      "description": "",
+      "descriptionEn": "",
+      "price": 155,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Bacardi Bianco",
+      "nameEn": "Bacardi Bianco",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Zacapa",
+      "nameEn": "Zacapa",
+      "description": "",
+      "descriptionEn": "",
+      "price": 179,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Malibu",
+      "nameEn": "Malibu",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Captain Morgan",
+      "nameEn": "Captain Morgan",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Havana Club",
+      "nameEn": "Havana Club",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Rum",
+      "categoryEn": "Rum",
+      "available": true
+    },
+    {
+      "name": "Fernet Classic / Citrus",
+      "nameEn": "Fernet Classic / Citrus",
+      "description": "",
+      "descriptionEn": "",
+      "price": 79,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Becherovka Classic / Lemond",
+      "nameEn": "Becherovka Classic / Lemond",
+      "description": "",
+      "descriptionEn": "",
+      "price": 79,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Jägermeister",
+      "nameEn": "Jägermeister",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Žufánek Slivovice z dubového sudu",
+      "nameEn": "Žufánek Oak-Aged Plum Brandy",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Žufánek Hruškovice z dubového sudu",
+      "nameEn": "Žufánek Oak-Aged Pear Brandy",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Žufánek Meruňka z dubového sudu",
+      "nameEn": "Žufánek Oak-Aged Apricot Brandy",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Žufánek Ořechovka",
+      "nameEn": "Žufánek Walnut Liqueur",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Žufánek Medový",
+      "nameEn": "Žufánek Honey Liqueur",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Žufánek Višňovka",
+      "nameEn": "Žufánek Sour Cherry Liqueur",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Fassbind Stářená Malina",
+      "nameEn": "Fassbind Aged Raspberry",
+      "description": "",
+      "descriptionEn": "",
+      "price": 198,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Fassbind Stářená Švestka",
+      "nameEn": "Fassbind Aged Plum",
+      "description": "",
+      "descriptionEn": "",
+      "price": 198,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Tatra Tea Selection – dle typu",
+      "nameEn": "Tatra Tea Selection – by type",
+      "description": "",
+      "descriptionEn": "",
+      "price": null,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Sambuca",
+      "nameEn": "Sambuca",
+      "description": "",
+      "descriptionEn": "",
+      "price": 135,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Bartida Zelená",
+      "nameEn": "Bartida Green Mint Liqueur",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Absinth",
+      "nameEn": "Absinthe",
+      "description": "",
+      "descriptionEn": "",
+      "price": 99,
+      "category": "Likéry a tvrdý alkohol",
+      "categoryEn": "Liqueurs & Spirits",
+      "available": true
+    },
+    {
+      "name": "Semi-dry White Paladine Chardonnay – sklenka / láhev",
+      "nameEn": "Semi-dry White Paladine Chardonnay – glass / bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 145,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true,
+      "bottlePrice": 415,
+      "priceUnit": "glass"
+    },
+    {
+      "name": "Dry White El. Pinot Grigio – sklenka / láhev",
+      "nameEn": "Dry White El. Pinot Grigio – glass / bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 145,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true,
+      "bottlePrice": 415,
+      "priceUnit": "glass"
+    },
+    {
+      "name": "Paladin El. Merlot Red Wine – sklenka / láhev",
+      "nameEn": "Paladin El. Merlot Red Wine – glass / bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 151,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true,
+      "bottlePrice": 425,
+      "priceUnit": "glass"
+    },
+    {
+      "name": "Semi-dry Red Primitivo Salento – láhev",
+      "nameEn": "Semi-dry Red Primitivo Salento – bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 515,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true,
+      "priceUnit": "bottle"
+    },
+    {
+      "name": "Arte Vini Dornfelder Red – sklenka / láhev",
+      "nameEn": "Arte Vini Dornfelder Red – glass / bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 169,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true,
+      "bottlePrice": 489,
+      "priceUnit": "glass"
+    },
+    {
+      "name": "Prosecco Vina Preciosa DOC – sklenka",
+      "nameEn": "Prosecco Vina Preciosa DOC – glass",
+      "description": "",
+      "descriptionEn": "",
+      "price": 115,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true,
+      "priceUnit": "glass"
+    },
+    {
+      "name": "Dry Paladin Prosecco DOC – láhev",
+      "nameEn": "Dry Paladin Prosecco DOC – bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 669,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true,
+      "priceUnit": "bottle"
+    },
+    {
+      "name": "Bohemia Sekt",
+      "nameEn": "Bohemia Sekt",
+      "description": "",
+      "descriptionEn": "",
+      "price": 549,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true
+    },
+    {
+      "name": "House Red Wine – sklenka / láhev",
+      "nameEn": "House Red Wine – glass / bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true
+    },
+    {
+      "name": "House White Wine – sklenka / láhev",
+      "nameEn": "House White Wine – glass / bottle",
+      "description": "",
+      "descriptionEn": "",
+      "price": 89,
+      "category": "Víno a Prosecco",
+      "categoryEn": "Wine & Prosecco",
+      "available": true
+    },
+    {
+      "name": "Domácí limonáda 0,3 l dle aktuální nabídky",
+      "nameEn": "Homemade Lemonade 0.3 l – ask for today's selection",
+      "description": "",
+      "descriptionEn": "",
+      "price": 79,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Kofola 0,3 l",
+      "nameEn": "Kofola 0.3 l",
+      "description": "",
+      "descriptionEn": "",
+      "price": 55,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Kofola 0,5 l",
+      "nameEn": "Kofola 0.5 l",
+      "description": "",
+      "descriptionEn": "",
+      "price": 65,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Coca-Cola / Coca-Cola Zero",
+      "nameEn": "Coca-Cola / Coca-Cola Zero",
+      "description": "",
+      "descriptionEn": "",
+      "price": 69,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Sprite",
+      "nameEn": "Sprite",
+      "description": "",
+      "descriptionEn": "",
+      "price": 69,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Fanta",
+      "nameEn": "Fanta",
+      "description": "",
+      "descriptionEn": "",
+      "price": 69,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Juice – jablko / pomeranč",
+      "nameEn": "Juice – apple / orange",
+      "description": "",
+      "descriptionEn": "",
+      "price": 69,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Mattoni neperlivá / perlivá",
+      "nameEn": "Mattoni still / sparkling",
+      "description": "",
+      "descriptionEn": "",
+      "price": 69,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Red Bull",
+      "nameEn": "Red Bull",
+      "description": "",
+      "descriptionEn": "",
+      "price": 125,
+      "category": "Nealkoholické nápoje / limonády",
+      "categoryEn": "Non-alcoholic Drinks / Lemonades",
+      "available": true
+    },
+    {
+      "name": "Thomas Henry Classic Tonic",
+      "nameEn": "Thomas Henry Classic Tonic",
+      "description": "",
+      "descriptionEn": "",
+      "price": 63,
+      "category": "Toniky 0,2 l",
+      "categoryEn": "Tonics 0.2 l",
+      "available": true
+    },
+    {
+      "name": "Thomas Henry Botanical Tonic",
+      "nameEn": "Thomas Henry Botanical Tonic",
+      "description": "",
+      "descriptionEn": "",
+      "price": 63,
+      "category": "Toniky 0,2 l",
+      "categoryEn": "Tonics 0.2 l",
+      "available": true
+    },
+    {
+      "name": "Thomas Henry Pink Grapefruit",
+      "nameEn": "Thomas Henry Pink Grapefruit",
+      "description": "",
+      "descriptionEn": "",
+      "price": 63,
+      "category": "Toniky 0,2 l",
+      "categoryEn": "Tonics 0.2 l",
+      "available": true
+    },
+    {
+      "name": "Thomas Henry Spicy Ginger Beer",
+      "nameEn": "Thomas Henry Spicy Ginger Beer",
+      "description": "",
+      "descriptionEn": "",
+      "price": 63,
+      "category": "Toniky 0,2 l",
+      "categoryEn": "Tonics 0.2 l",
+      "available": true
+    },
+    {
+      "name": "Thomas Henry Ginger Ale",
+      "nameEn": "Thomas Henry Ginger Ale",
+      "description": "",
+      "descriptionEn": "",
+      "price": 63,
+      "category": "Toniky 0,2 l",
+      "categoryEn": "Tonics 0.2 l",
+      "available": true
+    },
+    {
+      "name": "Thomas Henry Bitter Lemon",
+      "nameEn": "Thomas Henry Bitter Lemon",
+      "description": "",
+      "descriptionEn": "",
+      "price": 63,
+      "category": "Toniky 0,2 l",
+      "categoryEn": "Tonics 0.2 l",
+      "available": true
+    },
+    {
+      "name": "Thomas Henry Cherry Tonic",
+      "nameEn": "Thomas Henry Cherry Tonic",
+      "description": "",
+      "descriptionEn": "",
+      "price": 63,
+      "category": "Toniky 0,2 l",
+      "categoryEn": "Tonics 0.2 l",
+      "available": true
+    }
+  ]
 }
