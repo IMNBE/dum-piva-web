@@ -1,267 +1,190 @@
-
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import menu from '../data/menu.json';
-
 const foodCategories = [...new Set(menu.food.map((item) => item.category))];
 const drinkCategories = [...new Set(menu.otherDrinks.map((item) => item.category))];
-
 const fmt = (price, lang = 'cz') =>
   price == null || price === ''
     ? (lang === 'en' ? 'By type' : 'Dle typu')
     : `${price} ${lang === 'en' ? 'CZK' : 'Kč'}`;
-
-const drinkPrice = (item, lang) => {
-  if (item.bottlePrice != null) {
-    return `${fmt(item.price, lang)} / ${fmt(item.bottlePrice, lang)}`;
-  }
-  return fmt(item.price, lang);
-};
+const drinkPrice = (item, lang) =>
+  item.bottlePrice != null
+    ? `${fmt(item.price, lang)} / ${fmt(item.bottlePrice, lang)}`
+    : fmt(item.price, lang);
 ---
-
 <BaseLayout title="Menu | Dům Piva" description="Jídelní a nápojový lístek Dům Piva, Americká 43, Praha Vinohrady.">
-
-  <main class="menu-page lang-cz" id="menuPage">
-
-    <div class="language-switch" aria-label="Choose language">
-      <button type="button" class="language-button active" data-language="cz">CZ</button>
-      <button type="button" class="language-button" data-language="en">EN</button>
-    </div>
-
-    <section class="menu-hero">
-      <p class="eyebrow">
-        <span data-lang="cz">CO SI DÁŠ?</span>
-        <span data-lang="en">WHAT'S YOUR CHOICE?</span>
-      </p>
-
-      <h1>NAŠE<br /><em>MENU.</em></h1>
-
-      <p>
-        <span data-lang="cz">Dobré jídlo. Ještě lepší pivo.</span>
-        <span data-lang="en">Great food. Even better beer.</span>
-      </p>
-
-      <div class="menu-tabs">
-        <a href="#jidlo">
-          <span data-lang="cz">Jídlo</span>
-          <span data-lang="en">Food</span>
-        </a>
-        <a href="#pivo">
-          <span data-lang="cz">Pivo</span>
-          <span data-lang="en">Beer</span>
-        </a>
-        <a href="#napoje">
-          <span data-lang="cz">Ostatní nápoje</span>
-          <span data-lang="en">Other drinks</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="menu-section" id="jidlo">
-      <div class="section-heading">
-        <p class="eyebrow">
-          <span data-lang="cz">Z KUCHYNĚ</span>
-          <span data-lang="en">FROM OUR KITCHEN</span>
-        </p>
-        <h2>
-          <span data-lang="cz">Jídelní <em>lístek</em></span>
-          <span data-lang="en">Food <em>menu</em></span>
-        </h2>
-      </div>
-
-      {foodCategories.map((category) => (
-        <div class="menu-category">
-          <h3>
-            <span data-lang="cz">{category}</span>
-            <span data-lang="en">
-              {menu.food.find((item) => item.category === category)?.categoryEn || category}
-            </span>
-          </h3>
-
-          {menu.food
-            .filter((item) => item.category === category && item.available)
-            .map((item) => (
-              <article class="menu-item">
-                <div>
-                  <h4>
-                    <span data-lang="cz">{item.name}</span>
-                    <span data-lang="en">{item.nameEn || item.name}</span>
-                  </h4>
-
-                  {item.description && (
-                    <p>
-                      <span data-lang="cz">{item.description}</span>
-                      <span data-lang="en">{item.descriptionEn || item.description}</span>
-                    </p>
-                  )}
-
-                  {item.allergens?.length > 0 && (
-                    <small>
-                      <span data-lang="cz">Alergeny: </span>
-                      <span data-lang="en">Allergens: </span>
-                      {item.allergens.join(', ')}
-                    </small>
-                  )}
-                </div>
-
-                <strong>
-  <span data-lang="cz">{fmt(item.price, 'cz')}</span>
-  <span data-lang="en">{fmt(item.price, 'en')}</span>
-</strong>
-              </article>
-            ))}
-        </div>
-      ))}
-    </section>
-
-    <section class="menu-section drinks-section" id="pivo">
-      <div class="section-heading">
-        <p class="eyebrow">30 BEERS ON TAP</p>
-        <h2>
-          <span data-lang="cz">Pivní <em>lístek</em></span>
-          <span data-lang="en">Beer <em>menu</em></span>
-        </h2>
-        <p>
-          <span data-lang="cz">Aktuální nabídku piv zobrazíte po naskenování QR kódu nebo vám ji sdělí obsluha.</span>
-          <span data-lang="en">Scan the QR code for our current beer selection or ask our staff.</span>
-        </p>
-      </div>
-
-      {menu.beer.length
-        ? menu.beer.filter((item) => item.available).map((item) => (
-          <article class="menu-item">
-            <div>
-              <h4>
-                <span data-lang="cz">{item.name}</span>
-                <span data-lang="en">{item.nameEn || item.name}</span>
-              </h4>
-              <p>
-                <span data-lang="cz">{item.description || ''}</span>
-                <span data-lang="en">{item.descriptionEn || item.description || ''}</span>
-              </p>
-            </div>
-            <strong>{fmt(item.price)}</strong>
-          </article>
-        ))
-        : (
-          <p class="empty-note">
-            <span data-lang="cz">Pivní nabídka se právě připravuje.</span>
-            <span data-lang="en">Our beer selection is being updated.</span>
-          </p>
-        )}
-    </section>
-
-    <section class="menu-section" id="napoje">
-      <div class="section-heading">
-        <p class="eyebrow">
-          <span data-lang="cz">NĚCO DALŠÍHO</span>
-          <span data-lang="en">SOMETHING ELSE</span>
-        </p>
-        <h2>
-          <span data-lang="cz">Ostatní <em>nápoje</em></span>
-          <span data-lang="en">Other <em>drinks</em></span>
-        </h2>
-      </div>
-
-      {drinkCategories.map((category) => (
-        <div class="menu-category">
-          <h3>
-            <span data-lang="cz">{category}</span>
-            <span data-lang="en">
-              {menu.otherDrinks.find((item) => item.category === category)?.categoryEn || category}
-            </span>
-          </h3>
-
-          {menu.otherDrinks
-            .filter((item) => item.category === category && item.available)
-            .map((item) => (
-              <article class="menu-item">
-                <div>
-                  <h4>
-                    <span data-lang="cz">{item.name}</span>
-                    <span data-lang="en">{item.nameEn || item.name}</span>
-                  </h4>
-
-                  {item.description && (
-                    <p>
-                      <span data-lang="cz">{item.description}</span>
-                      <span data-lang="en">{item.descriptionEn || item.description}</span>
-                    </p>
-                  )}
-                </div>
-                <strong>
-  <span data-lang="cz">{drinkPrice(item, 'cz')}</span>
-  <span data-lang="en">{drinkPrice(item, 'en')}</span>
-</strong>
-              </article>
-            ))}
-        </div>
-      ))}
-    </section>
-
-    <p class="menu-note">
-      <span data-lang="cz">Ceny a dostupnost se mohou měnit. Informace o alergenech vám rádi sdělíme u obsluhy.</span>
-      <span data-lang="en">Prices and availability may change. Please ask our staff for allergen information.</span>
+<main class="menu-page lang-cz" id="menuPage">
+<div class="language-switch">
+  <button class="language-button active" type="button" data-language="cz" aria-pressed="true">CZ</button>
+  <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
+</div>
+<section class="menu-hero">
+  <p class="eyebrow">
+    <span data-lang="cz">DŮM PIVA · CO SI DÁŠ?</span>
+    <span data-lang="en">DŮM PIVA · WHAT'S YOUR CHOICE?</span>
+  </p>
+  <h1>
+    <span data-lang="cz">NAŠE<br/><em>MENU.</em></span>
+    <span data-lang="en">OUR<br/><em>MENU.</em></span>
+  </h1>
+  <p>
+    <span data-lang="cz">Dobré jídlo. Ještě lepší pivo.</span>
+    <span data-lang="en">Great food. Even better beer.</span>
+  </p>
+  <div class="menu-tabs">
+    <a href="#jidlo"><span data-lang="cz">JÍDLO</span><span data-lang="en">FOOD</span></a>
+    <a href="#pivo"><span data-lang="cz">PIVO</span><span data-lang="en">BEER</span></a>
+    <a href="#napoje"><span data-lang="cz">OSTATNÍ NÁPOJE</span><span data-lang="en">OTHER DRINKS</span></a>
+  </div>
+</section>
+<section class="menu-section" id="jidlo">
+  <div class="section-heading">
+    <p class="eyebrow">
+      <span data-lang="cz">Z NAŠÍ KUCHYNĚ</span>
+      <span data-lang="en">FROM OUR KITCHEN</span>
     </p>
-
-  </main>
-
-  <style>
-    .menu-page [data-lang="en"] { display: none; }
-
-    .menu-page.lang-en [data-lang="cz"] { display: none; }
-    .menu-page.lang-en [data-lang="en"] { display: inline; }
-
-    .menu-page.lang-en .menu-category h3 [data-lang="en"] {
-      display: block;
-    }
-
-    .language-switch {
-      display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-      margin: 18px 0;
-    }
-
-    .language-button {
-      border: 1px solid currentColor;
-      background: transparent;
-      padding: 9px 18px;
-      border-radius: 30px;
-      cursor: pointer;
-      font-weight: 700;
-    }
-
-    .language-button.active {
-      background: #17251d;
-      color: #fff;
-      border-color: #17251d;
-    }
-  </style>
-
-  <script>
-    const page = document.querySelector('#menuPage');
-
-    if (page) {
-      const buttons = page.querySelectorAll('.language-button');
-
-      buttons.forEach((button) => {
-        button.addEventListener('click', () => {
-          const language = button.dataset.language;
-
-          page.classList.toggle('lang-en', language === 'en');
-          page.classList.toggle('lang-cz', language === 'cz');
-
-          buttons.forEach((item) => {
-            const active = item === button;
-            item.classList.toggle('active', active);
-            item.setAttribute('aria-pressed', String(active));
-          });
-
-          document.documentElement.lang = language;
-        });
+    <h2>
+      <span data-lang="cz">Jídelní <em>lístek</em></span>
+      <span data-lang="en">Food <em>menu</em></span>
+    </h2>
+  </div>
+  {foodCategories.map((category) => (
+    <div class="menu-category">
+      <h3>
+        <span data-lang="cz">{category}</span>
+        <span data-lang="en">{menu.food.find((item) => item.category === category)?.categoryEn || category}</span>
+      </h3>
+      {menu.food.filter((item) => item.category === category && item.available).map((item) => (
+        <article class="menu-item">
+          <div>
+            <h4>
+              <span data-lang="cz">{item.name}</span>
+              <span data-lang="en">{item.nameEn || item.name}</span>
+            </h4>
+            {item.description && (
+              <p>
+                <span data-lang="cz">{item.description}</span>
+                <span data-lang="en">{item.descriptionEn || item.description}</span>
+              </p>
+            )}
+            {item.allergens?.length > 0 && (
+              <small>
+                <span data-lang="cz">Alergeny: </span>
+                <span data-lang="en">Allergens: </span>
+                {item.allergens.join(', ')}
+              </small>
+            )}
+          </div>
+          <strong>
+            <span data-lang="cz">{fmt(item.price, 'cz')}</span>
+            <span data-lang="en">{fmt(item.price, 'en')}</span>
+          </strong>
+        </article>
+      ))}
+    </div>
+  ))}
+</section>
+<section class="menu-section drinks-section" id="pivo">
+  <div class="section-heading">
+    <p class="eyebrow">30 BEERS ON TAP</p>
+    <h2>
+      <span data-lang="cz">Pivní <em>lístek</em></span>
+      <span data-lang="en">Beer <em>menu</em></span>
+    </h2>
+    <p>
+      <span data-lang="cz">Aktuální nabídku piv zobrazíte po naskenování QR kódu nebo vám ji sdělí obsluha.</span>
+      <span data-lang="en">Scan the QR code for our current beer selection or ask our staff.</span>
+    </p>
+  </div>
+  {menu.beer.length
+    ? menu.beer.filter((item) => item.available).map((item) => (
+      <article class="menu-item">
+        <div>
+          <h4>
+            <span data-lang="cz">{item.name}</span>
+            <span data-lang="en">{item.nameEn || item.name}</span>
+          </h4>
+          <p>
+            <span data-lang="cz">{item.description || ''}</span>
+            <span data-lang="en">{item.descriptionEn || item.description || ''}</span>
+          </p>
+        </div>
+        <strong>
+          <span data-lang="cz">{fmt(item.price, 'cz')}</span>
+          <span data-lang="en">{fmt(item.price, 'en')}</span>
+        </strong>
+      </article>
+    ))
+    : (
+      <p class="empty-note">
+        <span data-lang="cz">Pivní nabídka se právě připravuje.</span>
+        <span data-lang="en">Our beer selection is being updated.</span>
+      </p>
+    )
+  }
+</section>
+<section class="menu-section" id="napoje">
+  <div class="section-heading">
+    <p class="eyebrow">
+      <span data-lang="cz">NĚCO DALŠÍHO</span>
+      <span data-lang="en">SOMETHING ELSE</span>
+    </p>
+    <h2>
+      <span data-lang="cz">Ostatní <em>nápoje</em></span>
+      <span data-lang="en">Other <em>drinks</em></span>
+    </h2>
+  </div>
+  {drinkCategories.map((category) => (
+    <div class="menu-category">
+      <h3>
+        <span data-lang="cz">{category}</span>
+        <span data-lang="en">{menu.otherDrinks.find((item) => item.category === category)?.categoryEn || category}</span>
+      </h3>
+      {menu.otherDrinks.filter((item) => item.category === category && item.available).map((item) => (
+        <article class="menu-item">
+          <div>
+            <h4>
+              <span data-lang="cz">{item.name}</span>
+              <span data-lang="en">{item.nameEn || item.name}</span>
+            </h4>
+            {item.description && (
+              <p>
+                <span data-lang="cz">{item.description}</span>
+                <span data-lang="en">{item.descriptionEn || item.description}</span>
+              </p>
+            )}
+          </div>
+          <strong>
+            <span data-lang="cz">{drinkPrice(item, 'cz')}</span>
+            <span data-lang="en">{drinkPrice(item, 'en')}</span>
+          </strong>
+        </article>
+      ))}
+    </div>
+  ))}
+</section>
+<p class="menu-note">
+  <span data-lang="cz">Ceny a dostupnost se mohou měnit. Informace o alergenech vám rádi sdělíme u obsluhy.</span>
+  <span data-lang="en">Prices and availability may change. Please ask our staff for allergen information.</span>
+</p>
+</main>
+<script>
+const page = document.querySelector('#menuPage');
+if (page) {
+  const buttons = page.querySelectorAll('.language-button');
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const language = button.dataset.language;
+      page.classList.toggle('lang-en', language === 'en');
+      page.classList.toggle('lang-cz', language === 'cz');
+      buttons.forEach((item) => {
+        const active = item === button;
+        item.classList.toggle('active', active);
+        item.setAttribute('aria-pressed', String(active));
       });
-    }
-  </script>
-
+      document.documentElement.lang = language;
+    });
+  });
+}
+</script>
 </BaseLayout>
