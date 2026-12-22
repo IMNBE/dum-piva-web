@@ -6,35 +6,14 @@
   "phone": "",
   "instagram": "",
   "openingHours": [
-    {
-      "day": "Pondělí",
-      "hours": "Doplnit"
-    },
-    {
-      "day": "Úterý",
-      "hours": "Doplnit"
-    },
-    {
-      "day": "Středa",
-      "hours": "Doplnit"
-    },
-    {
-      "day": "Čtvrtek",
-      "hours": "Doplnit"
-    },
-    {
-      "day": "Pátek",
-      "hours": "Doplnit"
-    },
-    {
-      "day": "Sobota",
-      "hours": "Doplnit"
-    },
-    {
-      "day": "Neděle",
-      "hours": "Doplnit"
-    }
-  ],
+  {"day": "Neděle", "hours": "11:00–00:00"},
+  {"day": "Pondělí", "hours": "11:00–00:00"},
+  {"day": "Úterý", "hours": "11:00–00:00"},
+  {"day": "Středa", "hours": "11:00–00:00"},
+  {"day": "Čtvrtek", "hours": "11:00–00:00"},
+  {"day": "Pátek", "hours": "11:00–02:00"},
+  {"day": "Sobota", "hours": "11:00–02:00"}
+],
   "url": "https://dumpiva.cz",
   "domain": "dumpiva.cz"
 }
