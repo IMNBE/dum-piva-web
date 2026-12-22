@@ -1,0 +1,40 @@
+{
+  "name": "Dům Piva",
+  "tagline": "Svět dobrého piva.",
+  "intro": "30 piv na čepu. Poctivé jídlo. Atmosféra, kvůli které se vracíš.",
+  "address": "Americká 43, Praha 2 – Vinohrady",
+  "phone": "",
+  "instagram": "",
+  "openingHours": [
+    {
+      "day": "Pondělí",
+      "hours": "Doplnit"
+    },
+    {
+      "day": "Úterý",
+      "hours": "Doplnit"
+    },
+    {
+      "day": "Středa",
+      "hours": "Doplnit"
+    },
+    {
+      "day": "Čtvrtek",
+      "hours": "Doplnit"
+    },
+    {
+      "day": "Pátek",
+      "hours": "Doplnit"
+    },
+    {
+      "day": "Sobota",
+      "hours": "Doplnit"
+    },
+    {
+      "day": "Neděle",
+      "hours": "Doplnit"
+    }
+  ],
+  "url": "https://dumpiva.cz",
+  "domain": "dumpiva.cz"
+}

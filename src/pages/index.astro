@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import site from '../data/site.json';
+---
+<BaseLayout>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">PRAHA · VINOHRADY · AMERICKÁ 43</p>
+      <h1>SVĚT<br /><em>DOBRÉHO</em><br />PIVA.</h1>
+      <p class="lead">{site.intro}</p>
+      <div class="hero-actions"><a class="button button-light" href="/menu">Prohlédnout menu <span>↗</span></a><a class="text-link" href="#kontakt">Kde nás najdeš ↓</a></div>
+    </div>
+    <div class="hero-art" role="img" aria-label="Atmosférická ilustrace zlatého piva ve sklenici">
+      <div class="sun"></div><div class="glass"><div class="beer"></div><div class="foam"></div></div>
+      <span class="art-caption">ČERSTVĚ ČEPOVÁNO<br />S CHUTÍ A CHARAKTEREM</span>
+    </div>
+    <div class="hero-bottom"><span>POCTIVÉ PIVO</span><span>POCTIVÉ JÍDLO</span><span>DOBRÁ SPOLEČNOST</span></div>
+  </section>
+  <section class="intro-section" id="nabidka">
+    <p class="eyebrow">VÍTEJ V DOMĚ PIVA</p>
+    <div class="intro-grid"><h2>Místo, kde<br /><em>to žije.</em></h2><div><p>Výběr piv, na který je spoleh. Jídlo, které patří na stůl. A atmosféra, kvůli které se zdržíš o sklenici déle.</p><a class="under-link" href="/menu">Prozkoumat naši nabídku <span>↗</span></a></div></div>
+  </section>
+  <section class="feature-grid">
+    <article class="feature feature-beer"><p class="eyebrow">01 / NA ČEPU</p><h3>30 piv.<br /><em>Nekonečno chutí.</em></h3><p>Od poctivých ležáků po zajímavé pivní speciály.</p><a href="/menu#pivo">Nápojový lístek ↗</a></article>
+    <article class="feature feature-food"><p class="eyebrow">02 / Z KUCHYNĚ</p><h3>Poctivě.<br /><em>Bez zkratek.</em></h3><p>Oblíbené hospodské klasiky i něco navíc.</p><a href="/menu#jidlo">Jídelní lístek ↗</a></article>
+  </section>
+  <section class="contact-section" id="kontakt"><div><p class="eyebrow">STAV SE NA JEDNO</p><h2>Najdeš nás<br /><em>na Vinohradech.</em></h2><p>{site.address}</p></div><div class="contact-card"><span class="contact-mark">DP.</span><p>Dům Piva</p><p>{site.address}</p><a class="button button-light" href="https://www.google.com/maps/search/?api=1&query=Americk%C3%A1+43+Praha">Navigovat k nám ↗</a></div></section>
+</BaseLayout>

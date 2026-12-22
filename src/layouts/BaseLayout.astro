@@ -1,0 +1,31 @@
+---
+import '../styles/global.css';
+const { title = 'Dům Piva | Praha Vinohrady', description = '30 piv na čepu a poctivé jídlo. Dům Piva, Americká 43, Praha Vinohrady.' } = Astro.props;
+---
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#14251e" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Dům Piva – úvod">DŮM <span>PIVA</span></a>
+      <nav aria-label="Hlavní navigace">
+        <a href="/#nabidka">Nabídka</a>
+        <a href="/menu">Menu</a>
+        <a href="/#kontakt">Kontakt</a>
+      </nav>
+      <a class="header-cta" href="/menu">Zobrazit menu <span>↗</span></a>
+    </header>
+    <main><slot /></main>
+    <footer class="site-footer">
+      <a class="brand" href="/">DŮM <span>PIVA</span></a>
+      <p>Americká 43 · Praha 2 – Vinohrady</p>
+      <small>© {new Date().getFullYear()} Dům Piva</small>
+    </footer>
+  </body>
+</html>

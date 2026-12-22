@@ -1,0 +1,16 @@
+{
+  "food": [
+    { "name": "Grilovaný kuřecí steak s vařeným bramborem", "description": "200 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
+    { "name": "Vepřová BBQ žebra s oblohou", "description": "500 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
+    { "name": "Kuřecí řízek s vařeným bramborem", "description": "200 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
+    { "name": "Vepřové koleno s oblohou", "description": "750 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
+    { "name": "Grilovaná klobása s oblohou", "description": "200 g", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
+    { "name": "Kuřecí křídla", "description": "", "price": null, "category": "Hlavní jídla", "available": true, "allergens": [] },
+    { "name": "Caesar salát vegetarián", "description": "Římský salát, parmezán, krutony, dresink", "price": null, "category": "Saláty", "available": true, "allergens": [] },
+    { "name": "Kuřecí Caesar salát", "description": "100 g grilovaného kuřete, slanina, římský salát, parmezán, krutony, dresink", "price": null, "category": "Saláty", "available": true, "allergens": [] },
+    { "name": "Řecký salát", "description": "Rajčata, okurky, cibule, feta, olivy, oregano", "price": null, "category": "Saláty", "available": true, "allergens": [] },
+    { "name": "Míchaný salát", "description": "", "price": null, "category": "Saláty", "available": true, "allergens": [] }
+  ],
+  "beer": [],
+  "otherDrinks": []
+}

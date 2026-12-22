@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import menu from '../data/menu.json';
+const foodCategories = [...new Set(menu.food.map((item) => item.category))];
+const fmt = (price) => price == null || price === '' ? 'Cena bude doplněna' : `${price} Kč`;
+---
+<BaseLayout title="Menu | Dům Piva" description="Jídelní a nápojový lístek Dům Piva, Americká 43, Praha Vinohrady.">
+  <section class="menu-hero"><p class="eyebrow">CO SI DÁŠ?</p><h1>NAŠE<br /><em>MENU.</em></h1><p>Dobré jídlo. Ještě lepší pivo.</p><div class="menu-tabs"><a href="#jidlo">Jídlo</a><a href="#pivo">Pivo</a><a href="#napoje">Ostatní nápoje</a></div></section>
+  <section class="menu-section" id="jidlo"><div class="section-heading"><p class="eyebrow">Z KUCHYNĚ</p><h2>Jídelní <em>lístek</em></h2></div>{foodCategories.map((category) => <div class="menu-category"><h3>{category}</h3>{menu.food.filter((item) => item.category === category && item.available).map((item) => <article class="menu-item"><div><h4>{item.name}</h4>{item.description && <p>{item.description}</p>}{item.allergens?.length > 0 && <small>Alergeny: {item.allergens.join(', ')}</small>}</div><strong>{fmt(item.price)}</strong></article>)}</div>)}</section>
+  <section class="menu-section drinks-section" id="pivo"><div class="section-heading"><p class="eyebrow">30 PIV NA ČEPU</p><h2>Pivní <em>lístek</em></h2><p>Aktuální nabídku piv doplníme v administraci.</p></div>{menu.beer.length ? menu.beer.filter((item) => item.available).map((item) => <article class="menu-item"><div><h4>{item.name}</h4><p>{item.brewery || ''} {item.style || ''} {item.volume || ''}</p></div><strong>{fmt(item.price)}</strong></article>) : <p class="empty-note">Pivní nabídka se právě připravuje.</p>}</section>
+  <section class="menu-section" id="napoje"><div class="section-heading"><p class="eyebrow">NĚCO DALŠÍHO</p><h2>Ostatní <em>nápoje</em></h2></div>{menu.otherDrinks.length ? menu.otherDrinks.filter((item) => item.available).map((item) => <article class="menu-item"><div><h4>{item.name}</h4><p>{item.description || ''}</p></div><strong>{fmt(item.price)}</strong></article>) : <p class="empty-note">Nabídku dalších nápojů připravujeme.</p>}</section>
+  <p class="menu-note">Ceny a dostupnost se mohou měnit. Informace o alergenech vám rádi sdělíme obsluhou.</p>
+</BaseLayout>

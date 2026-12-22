@@ -1,0 +1,67 @@
+backend:
+  name: github
+  repo: TVE_GITHUB_UZIVATELSKE_JMENO/dum-piva-web # po založení GitHubu nahraď svým uživatelským jménem
+  branch: main
+media_folder: "public/images"
+public_folder: "/images"
+locale: "cs"
+site_url: https://dumpiva.cz
+publish_mode: simple
+collections:
+  - name: "menu"
+    label: "Jídelní a nápojový lístek"
+    files:
+      - name: "menu"
+        label: "Kompletní menu"
+        file: "src/data/menu.json"
+        format: "json"
+        fields:
+          - label: "Jídla"
+            name: "food"
+            widget: "list"
+            summary: "{{fields.name}} – {{fields.price}} Kč"
+            fields:
+              - { label: "Název", name: "name", widget: "string" }
+              - { label: "Popis / gramáž", name: "description", widget: "string", required: false }
+              - { label: "Cena (Kč)", name: "price", widget: "number", value_type: "int", required: false }
+              - { label: "Kategorie", name: "category", widget: "string" }
+              - { label: "Dostupné", name: "available", widget: "boolean", default: true }
+              - { label: "Alergeny (čísla)", name: "allergens", widget: "list", required: false, field: { label: "Alergen", name: "allergen", widget: "string" } }
+          - label: "Piva na čepu"
+            name: "beer"
+            widget: "list"
+            fields:
+              - { label: "Název piva", name: "name", widget: "string" }
+              - { label: "Pivovar", name: "brewery", widget: "string", required: false }
+              - { label: "Styl", name: "style", widget: "string", required: false }
+              - { label: "Objem", name: "volume", widget: "string", required: false }
+              - { label: "Cena (Kč)", name: "price", widget: "number", value_type: "int", required: false }
+              - { label: "Dostupné", name: "available", widget: "boolean", default: true }
+          - label: "Ostatní nápoje"
+            name: "otherDrinks"
+            widget: "list"
+            fields:
+              - { label: "Název", name: "name", widget: "string" }
+              - { label: "Popis", name: "description", widget: "string", required: false }
+              - { label: "Cena (Kč)", name: "price", widget: "number", value_type: "int", required: false }
+              - { label: "Dostupné", name: "available", widget: "boolean", default: true }
+  - name: "settings"
+    label: "Informace o podniku"
+    files:
+      - name: "site"
+        label: "Kontakty a otevírací doba"
+        file: "src/data/site.json"
+        format: "json"
+        fields:
+          - { label: "Název podniku", name: "name", widget: "string" }
+          - { label: "Slogan", name: "tagline", widget: "string" }
+          - { label: "Úvodní text", name: "intro", widget: "text" }
+          - { label: "Adresa", name: "address", widget: "string" }
+          - { label: "Telefon", name: "phone", widget: "string", required: false }
+          - { label: "Instagram", name: "instagram", widget: "string", required: false }
+          - label: "Otevírací doba"
+            name: "openingHours"
+            widget: "list"
+            fields:
+              - { label: "Den", name: "day", widget: "string" }
+              - { label: "Čas", name: "hours", widget: "string" }
