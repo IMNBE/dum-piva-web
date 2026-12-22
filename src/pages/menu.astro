@@ -104,7 +104,10 @@ const drinkPrice = (item, lang) => {
                   )}
                 </div>
 
-                <strong>{fmt(item.price)}</strong>
+                <strong>
+  <span data-lang="cz">{fmt(item.price, 'cz')}</span>
+  <span data-lang="en">{fmt(item.price, 'en')}</span>
+</strong>
               </article>
             ))}
         </div>
