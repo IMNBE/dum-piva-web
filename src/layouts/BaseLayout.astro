@@ -1,5 +1,7 @@
+
 ---
 import '../styles/global.css';
+
 const {
   title = 'Dům Piva — Svět dobrého piva',
   description = '30 piv na čepu, poctivé jídlo a dobrá atmosféra. Dům Piva, Americká 43, Praha 2 – Vinohrady.'
@@ -13,138 +15,90 @@ const {
   <meta name="description" content={description} />
   <meta name="theme-color" content="#030303" />
   <title>{title}</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
 </head>
+
 <body>
   <header class="site-header">
     <a class="brand" href="/">
       <span class="brand-mark">DP</span>
-      <span class="brand-word">DŮM <i>PIVA</i><small>SVĚT DOBRÉHO PIVA</small></span>
+      <span class="brand-word">
+        DŮM <i>PIVA</i>
+        <small>SVĚT DOBRÉHO PIVA</small>
+      </span>
     </a>
+
     <nav class="desktop-nav">
       <a href="/#pivo">PIVO</a>
       <a href="/#jidlo">JÍDLO</a>
       <a href="/menu">NÁPOJOVÝ LÍSTEK</a>
-      <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">PIVA & MENU ↗</a>
+      <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">PIVA ↗</a>
       <a href="/#kontakt">KONTAKT</a>
     </nav>
-    <a class="header-cta" href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">OTEVŘÍT MENU ↗</a>
-    <button class="mobile-menu-toggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
+
+    <a
+      class="header-cta"
+      href="https://dumpiva-menu.netlify.app"
+      target="_blank"
+      rel="noreferrer"
+    >
+      OTEVŘÍT MENU ↗
+    </a>
+
+    <button
+      class="mobile-menu-toggle"
+      type="button"
+      aria-label="Otevřít navigaci"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
   </header>
+
   <nav class="mobile-nav">
     <a href="/#pivo">Pivo</a>
     <a href="/#jidlo">Jídlo</a>
     <a href="/menu">Nápojový lístek</a>
-    <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">Piva & menu ↗</a>
+    <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">Piva ↗</a>
     <a href="/#kontakt">Kontakt</a>
   </nav>
-  <main><slot /></main>
+
+  <main>
+    <slot />
+  </main>
+
   <footer class="site-footer">
     <div>
       <a class="brand" href="/">
         <span class="brand-mark">DP</span>
-        <span class="brand-word">DŮM <i>PIVA</i><small>SVĚT DOBRÉHO PIVA</small></span>
+        <span class="brand-word">
+          DŮM <i>PIVA</i>
+          <small>SVĚT DOBRÉHO PIVA</small>
+        </span>
       </a>
+
       <p>Poctivé pivo. Dobré jídlo. Vinohradská atmosféra.</p>
     </div>
+
     <div class="footer-meta">
       <span>AMERICKÁ 43 · PRAHA 2</span>
       <span>© {new Date().getFullYear()} DŮM PIVA</span>
     </div>
   </footer>
+
   <script>
     const toggle = document.querySelector('.mobile-menu-toggle');
     const nav = document.querySelector('.mobile-nav');
+
     toggle?.addEventListener('click', () => {
       const open = nav?.classList.toggle('is-open') ?? false;
+
       toggle.setAttribute('aria-expanded', String(open));
       toggle.textContent = open ? '×' : '☰';
     });
   </script>
 </body>
 </html>
-
-/* DUM PIVA — NAVIGATION BUTTONS */
-.desktop-nav {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: nowrap;
-}
-
-.desktop-nav a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 13px 12px;
-  border: 1px solid #514633;
-  color: #d0b77f;
-  font-size: 8px;
-  letter-spacing: .12em;
-  white-space: nowrap;
-  transition: background .2s ease, color .2s ease;
-}
-
-.desktop-nav a:hover {
-  background: #4b3f33;
-  color: #eaebea;
-}
-
-.desktop-nav a[href="/menu"] {
-  background: #b49a66;
-  border-color: #b49a66;
-  color: #080807;
-}
-
-.desktop-nav a[href="/menu"]:hover {
-  background: #d0b77f;
-}
-
-@media (max-width: 1100px) and (min-width: 801px) {
-  .site-header {
-    padding-left: 3vw;
-    padding-right: 3vw;
-  }
-
-  .desktop-nav {
-    gap: 5px;
-  }
-
-  .desktop-nav a {
-    padding: 11px 8px;
-    font-size: 7px;
-  }
-}
-
-/* MOBILE NAVIGATION BUTTONS */
-@media (max-width: 800px) {
-  .mobile-nav {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 9px;
-    padding: 18px 6vw 22px;
-  }
-
-  .mobile-nav.is-open {
-    display: grid;
-  }
-
-  .mobile-nav a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 48px;
-    padding: 12px 8px;
-    border: 1px solid #514633;
-    text-align: center;
-    font-size: 9px;
-    letter-spacing: .1em;
-  }
-
-  .mobile-nav a[href="/menu"] {
-    background: #b49a66;
-    border-color: #b49a66;
-    color: #080807;
-  }
-}
