@@ -1174,3 +1174,185 @@ html[lang="en"] [data-lang="en"] {
   position: relative;
   z-index: 2;
 }
+
+/* =========================================
+   DUM PIVA — FINAL RESPONSIVE SYSTEM
+   ========================================= */
+
+/* GLOBAL LANGUAGE SWITCH */
+html:not([lang="en"]) [data-lang="en"] {
+  display: none !important;
+}
+
+html[lang="en"] [data-lang="cz"] {
+  display: none !important;
+}
+
+html[lang="en"] [data-lang="en"] {
+  display: inline !important;
+}
+
+/* LANGUAGE SWITCH — NORMAL FLOW */
+#globalLanguageSwitch {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  min-height: 52px;
+  padding: 14px 7vw 0;
+  background: #030303;
+  pointer-events: auto;
+}
+
+#globalLanguageSwitch .language-button {
+  min-width: 46px;
+  min-height: 34px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+/* HERO — RESTORE ORIGINAL LAYERING */
+.hero {
+  isolation: auto;
+  z-index: auto;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: auto;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* FULL WIDTH LOGO + WHITE FADE */
+.hero-logo {
+  position: relative;
+  left: calc((100% - 100vw) / 2);
+  width: 100vw;
+  max-width: none;
+  margin: 0 0 30px;
+  padding: 0;
+  background: transparent;
+  display: block;
+  overflow: hidden;
+}
+
+.hero-logo img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+}
+
+/* RESPONSIVE NAVIGATION */
+@media (max-width: 1100px) {
+  .site-header {
+    position: relative;
+    z-index: 30;
+    height: 72px;
+    padding: 0 5vw;
+  }
+
+  .desktop-nav,
+  .header-cta {
+    display: none !important;
+  }
+
+  .mobile-menu-toggle {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border: 1px solid #766344;
+    background: transparent;
+    color: #d0b77f;
+    font-size: 22px;
+  }
+
+  #globalLanguageSwitch {
+    min-height: 52px;
+    padding: 14px 6vw 0;
+  }
+
+  .mobile-nav {
+    display: none;
+    position: absolute;
+    z-index: 40;
+    top: 124px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    padding: 18px 6vw 22px;
+    background: #090909;
+    border-bottom: 1px solid #292929;
+  }
+
+  .mobile-nav.is-open {
+    display: grid;
+  }
+
+  .mobile-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 58px;
+    padding: 12px 8px;
+    box-sizing: border-box;
+    border: 1px solid #514633;
+    background: #090909;
+    color: #d0b77f;
+    text-align: center;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: .1em;
+    transition: background .25s ease, color .25s ease;
+  }
+
+  .mobile-nav a:hover,
+  .mobile-nav a:focus-visible,
+  .mobile-nav a:active {
+    background: #b49a66;
+    color: #080807;
+  }
+
+  .hero-logo {
+    left: calc((100% - 100vw) / 2);
+    width: 100vw;
+  }
+}
+
+/* IPHONE LANDSCAPE */
+@media (max-width: 1100px) and (orientation: landscape) {
+  .site-header {
+    height: 64px;
+  }
+
+  .mobile-nav {
+    top: 116px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 12px 6vw 16px;
+  }
+
+  .mobile-nav a {
+    min-height: 48px;
+    padding: 9px;
+  }
+}
