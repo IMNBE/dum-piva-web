@@ -404,4 +404,51 @@ padding:42px 6.5vw;display:flex;justify-content:space-between;align-items:end
     max-width: 100%;
   }
 }
+/* DUM PIVA — GOLD NAVIGATION HOVER SYSTEM */
 
+.desktop-nav a,
+.mobile-nav a {
+  background: #090a09 !important;
+  color: #d0b77f !important;
+  border: 1px solid #514633 !important;
+  transition:
+    background .25s ease,
+    color .25s ease,
+    border-color .25s ease;
+}
+
+/* Remove permanent gold active state */
+.desktop-nav a[href="/menu"],
+.mobile-nav a[href="/menu"] {
+  background: #090a09 !important;
+  color: #d0b77f !important;
+  border-color: #514633 !important;
+}
+
+/* Gold hover */
+.desktop-nav a:hover,
+.mobile-nav a:hover,
+.desktop-nav a:focus-visible,
+.mobile-nav a:focus-visible,
+.desktop-nav a:active,
+.mobile-nav a:active {
+  background: #b49a66 !important;
+  color: #080807 !important;
+  border-color: #b49a66 !important;
+}
+
+/* Mobile touch feedback */
+@media (max-width: 800px) {
+  .mobile-nav a {
+    min-height: 58px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+  }
+
+  .mobile-nav a:active {
+    background: #b49a66 !important;
+    color: #080807 !important;
+  }
+}
