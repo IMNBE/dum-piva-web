@@ -1,3 +1,4 @@
+
 ---
 import '../styles/global.css';
 
@@ -28,48 +29,30 @@ const {
       </span>
     </a>
 
-    <nav class="desktop-nav">
-      <a href="/#jidlo">JÍDLO</a>
-      <a href="/menu">NÁPOJOVÝ LÍSTEK</a>
-      <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">PIVA</a>
-      <a href="/#kontakt">KONTAKT</a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="/#jidlo"><span data-lang="cz">JÍDLO</span><span data-lang="en">FOOD</span></a>
+      <a href="/menu"><span data-lang="cz">NÁPOJOVÝ LÍSTEK</span><span data-lang="en">DRINKS MENU</span></a>
+      <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer"><span data-lang="cz">PIVA</span><span data-lang="en">BEERS</span></a>
+      <a href="/#kontakt"><span data-lang="cz">KONTAKT</span><span data-lang="en">CONTACT</span></a>
     </nav>
 
     <a class="header-cta" href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">
       OTEVŘÍT MENU
     </a>
 
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Otevřít navigaci"
-      aria-expanded="false"
-    >☰</button>
-  </header>  <div class="language-switch" id="globalLanguageSwitch">
+    <button class="mobile-menu-toggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
+  </header>
+
+  <div class="language-switch" id="globalLanguageSwitch" aria-label="Choose language">
     <button class="language-button active" type="button" data-site-language="cs" aria-pressed="true">CZ</button>
     <button class="language-button" type="button" data-site-language="en" aria-pressed="false">EN</button>
   </div>
 
   <nav class="mobile-nav">
-    <a href="/#jidlo">
-      <span data-lang="cz">Jídlo</span>
-      <span data-lang="en">Food</span>
-    </a>
-
-    <a href="/menu">
-      <span data-lang="cz">Nápojový lístek</span>
-      <span data-lang="en">Drinks menu</span>
-    </a>
-
-    <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">
-      <span data-lang="cz">Piva</span>
-      <span data-lang="en">Beers</span>
-    </a>
-
-    <a href="/#kontakt">
-      <span data-lang="cz">Kontakt</span>
-      <span data-lang="en">Contact</span>
-    </a>
+    <a href="/#jidlo"><span data-lang="cz">Jídlo</span><span data-lang="en">Food</span></a>
+    <a href="/menu"><span data-lang="cz">Nápojový lístek</span><span data-lang="en">Drinks menu</span></a>
+    <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer"><span data-lang="cz">Piva</span><span data-lang="en">Beers</span></a>
+    <a href="/#kontakt"><span data-lang="cz">Kontakt</span><span data-lang="en">Contact</span></a>
   </nav>
 
   <main>
@@ -94,24 +77,24 @@ const {
     </div>
   </footer>
 
-  
   <script>
-    const toggle = document.querySelector('.mobile-menu-toggle');
-    const nav = document.querySelector('.mobile-nav');
+    const menuToggle = document.querySelector('.mobile-menu-toggle');
+    const mobileNav = document.querySelector('.mobile-nav');
 
-    toggle?.addEventListener('click', () => {
-      const open = nav?.classList.toggle('is-open') ?? false;
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.textContent = open ? '×' : '☰';
+    menuToggle?.addEventListener('click', () => {
+      const isOpen = mobileNav?.classList.toggle('is-open') ?? false;
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '×' : '☰';
     });
 
-    const languageButtons = document.querySelectorAll('[data-site-language]');
+    const languageButtons = document.querySelectorAll('#globalLanguageSwitch [data-site-language]');
 
     function setSiteLanguage(language) {
-      document.documentElement.lang = language;
+      const selectedLanguage = language === 'en' ? 'en' : 'cs';
+      document.documentElement.lang = selectedLanguage;
 
-      document.querySelectorAll('.language-button').forEach((button) => {
-        const active = button.dataset.siteLanguage === language;
+      languageButtons.forEach((button) => {
+        const active = button.dataset.siteLanguage === selectedLanguage;
         button.classList.toggle('active', active);
         button.setAttribute('aria-pressed', String(active));
       });
@@ -119,9 +102,13 @@ const {
       const menuPage = document.querySelector('#menuPage');
 
       if (menuPage) {
-        menuPage.classList.toggle('lang-en', language === 'en');
-        menuPage.classList.toggle('lang-cz', language === 'cs');
+        menuPage.classList.toggle('lang-en', selectedLanguage === 'en');
+        menuPage.classList.toggle('lang-cz', selectedLanguage === 'cs');
       }
+
+      try {
+        window.localStorage.setItem('dumPivaLanguage', selectedLanguage);
+      } catch (error) {}
     }
 
     languageButtons.forEach((button) => {
@@ -129,4 +116,12 @@ const {
         setSiteLanguage(button.dataset.siteLanguage);
       });
     });
+
+    try {
+      setSiteLanguage(window.localStorage.getItem('dumPivaLanguage') || 'cs');
+    } catch (error) {
+      setSiteLanguage('cs');
+    }
   </script>
+</body>
+</html>
