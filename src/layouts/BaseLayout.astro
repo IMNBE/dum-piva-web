@@ -45,7 +45,10 @@ const {
       aria-label="Otevřít navigaci"
       aria-expanded="false"
     >☰</button>
-  </header>
+  </header>  <div class="language-switch" id="globalLanguageSwitch">
+    <button class="language-button active" type="button" data-site-language="cs" aria-pressed="true">CZ</button>
+    <button class="language-button" type="button" data-site-language="en" aria-pressed="false">EN</button>
+  </div>
 
   <nav class="mobile-nav">
     <a href="/#jidlo">
@@ -100,6 +103,40 @@ const {
       toggle.setAttribute('aria-expanded', String(open));
       toggle.textContent = open ? '×' : '☰';
     });
-  </script>
+  <script>
+  const toggle = document.querySelector('.mobile-menu-toggle');
+  const nav = document.querySelector('.mobile-nav');
+
+  toggle?.addEventListener('click', () => {
+    const open = nav?.classList.toggle('is-open') ?? false;
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? '×' : '☰';
+  });
+
+  const languageButtons = document.querySelectorAll('[data-site-language]');
+
+  function setSiteLanguage(language) {
+    document.documentElement.lang = language;
+
+    document.querySelectorAll('.language-button').forEach((button) => {
+      const active = button.dataset.siteLanguage === language;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+
+    const menuPage = document.querySelector('#menuPage');
+
+    if (menuPage) {
+      menuPage.classList.toggle('lang-en', language === 'en');
+      menuPage.classList.toggle('lang-cz', language === 'cs');
+    }
+  }
+
+  languageButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      setSiteLanguage(button.dataset.siteLanguage);
+    });
+  });
+</script>
 </body>
 </html>
