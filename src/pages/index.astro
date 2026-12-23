@@ -2,103 +2,90 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import site from '../data/site.json';
 ---
+
 <BaseLayout>
   <section class="hero">
-  <div class="hero-image"></div>
-  <div class="hero-shade"></div>
+    <div class="hero-image"></div>
+    <div class="hero-shade"></div>
 
-  <div class="hero-content">
+    <div class="hero-content">
+      <div class="hero-logo">
+        <img
+          src="/dum-piva-logo.png?v=3"
+          alt="Dům Piva — Anno MMXXVI"
+        />
+      </div>
 
-    <div class="hero-logo">
-  <img
-    src="/dum-piva-logo.png?v=3"
-    alt="Dům Piva — Anno MMXXVI"
-  />
-</div>
+      <p class="eyebrow"><b></b> PRAHA · VINOHRADY · AMERICKÁ 43</p>
+      <p class="hero-kicker">MÍSTO PRO DOBRÉ CHVÍLE</p>
 
-    <p class="eyebrow"><b></b> PRAHA · VINOHRADY · AMERICKÁ 43</p>
-    <p class="hero-kicker">MÍSTO PRO DOBRÉ CHVÍLE</p>
-    <h1>SVĚT<br/><em>DOBRÉHO</em><br/>PIVA.</h1>
-    <p class="hero-lead">30 piv na čepu. Poctivé jídlo. Atmosféra, která má svůj charakter.</p>
+      <h1>SVĚT<br/><em>DOBRÉHO</em><br/>PIVA.</h1>
 
-    <div class="hero-actions">
-      <a class="button button-gold" href="/menu">PROHLÉDNOUT MENU</a>
-      <a class="scroll-link" href="#pivo">PROZKOUMAT DŮM ↓</a>
+      <p class="hero-lead">
+        30 piv na čepu. Poctivé jídlo. Atmosféra, která má svůj charakter.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-gold" href="/menu">PROHLÉDNOUT MENU</a>
+        <a class="scroll-link" href="#pivo">PROZKOUMAT DŮM ↓</a>
+      </div>
     </div>
 
-  </div>
+    <div class="hero-side-note">DŮM PIVA — EST. PRAHA</div>
+    <div class="hero-index"><span>01</span> / 04</div>
+  </section>
 
-  <div class="hero-side-note">DŮM PIVA — EST. PRAHA</div>
-  <div class="hero-index"><span>01</span> / 04</div>
-</section>
-<section class="manifesto section-wrap">
-  <div class="section-label"><span>01</span><i></i> NÁŠ PŘÍSTUP</div>
-  <div class="manifesto-grid">
-    <h2>VÍC NEŽ JEN<br/><em>DALŠÍ PIVNICE.</em></h2>
-    <div class="manifesto-copy">
-      <p>Věříme v dobré pivo, poctivé jídlo a místa, kde se lidé potkávají. Bez zbytečných řečí. S chutí, která zůstane.</p>
-      <a class="line-link" href="/menu">POZNEJ NAŠI NABÍDKU</a>
+  <section class="manifesto section-wrap">
+    <div class="section-label"><span>01</span><i></i> NÁŠ PŘÍSTUP</div>
+    <div class="manifesto-grid">
+      <h2>VÍC NEŽ JEN<br/><em>DALŠÍ PIVNICE.</em></h2>
+      <div class="manifesto-copy">
+        <p>Věříme v dobré pivo, poctivé jídlo a místa, kde se lidé potkávají. Bez zbytečných řečí. S chutí, která zůstane.</p>
+        <a class="line-link" href="/menu">POZNEJ NAŠI NABÍDKU</a>
+      </div>
     </div>
-  </div>
-</section>
-<section class="feature-section" id="pivo">
-  <div class="feature-photo"></div>
-  <div class="feature-copy">
-    <div class="section-label"><span>02</span><i></i> NA ČEPU</div>
-    <p class="feature-number">30</p>
-    <h2>PIV.<br/><em>KAŽDÉ S CHARAKTEREM.</em></h2>
-    <p>Od poctivých ležáků až po pivní speciály. Objevuj nové chutě a najdi si svého favorita.</p>
-    <a class="line-link" href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">PIVNÍ LÍSTEK</a>
-  </div>
-</section>
-<section class="food-section" id="jidlo">
-  <div class="food-copy">
-    <div class="section-label"><span>03</span><i></i> Z NAŠÍ KUCHYNĚ</div>
-    <h2>POCTIVĚ.<br/><em>BEZ ZKRATEK.</em></h2>
-    <p>Hospodské klasiky, burgery, saláty a jídla, která k dobrému pivu prostě patří.</p>
-    <a class="line-link" href="/menu#jidlo">JÍDELNÍ LÍSTEK</a>
-  </div>
-  <div class="food-photo"></div>
-</section>
-<section class="visit-section" id="kontakt">
-  <div class="visit-image"></div>
-  <div class="visit-content">
-    <div class="section-label"><span>04</span><i></i> NAJDEŠ NÁS</div>
-    <p class="eyebrow">DŮM PIVA · VINOHRADY</p>
-    <h2>TAK SE<br/><em>STAV.</em></h2>
-    <p class="visit-address">{site.address}</p>
-    <a class="button button-gold" href="https://www.google.com/maps/search/?api=1&query=Americk%C3%A1+43+Praha" target="_blank" rel="noreferrer">NAVIGOVAT K NÁM</a>
-    <p>
-      <a class="visit-phone" href="tel:+420722752642">722 752 642</a>
-      <a class="visit-instagram" href="https://www.instagram.com/dum_piva/" target="_blank" rel="noreferrer">INSTAGRAM</a>
-    </p>
-  </div>
-</section>
+  </section>
+
+  <section class="feature-section" id="pivo">
+    <div class="feature-photo"></div>
+    <div class="feature-copy">
+      <div class="section-label"><span>02</span><i></i> NA ČEPU</div>
+      <p class="feature-number">30</p>
+      <h2>PIV.<br/><em>KAŽDÉ S CHARAKTEREM.</em></h2>
+      <p>Od poctivých ležáků až po pivní speciály. Objevuj nové chutě a najdi si svého favorita.</p>
+      <a class="line-link" href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">PIVNÍ LÍSTEK</a>
+    </div>
+  </section>
+
+  <section class="food-section" id="jidlo">
+    <div class="food-copy">
+      <div class="section-label"><span>03</span><i></i> Z NAŠÍ KUCHYNĚ</div>
+      <h2>POCTIVĚ.<br/><em>BEZ ZKRATEK.</em></h2>
+      <p>Hospodské klasiky, burgery, saláty a jídla, která k dobrému pivu prostě patří.</p>
+      <a class="line-link" href="/menu#jidlo">JÍDELNÍ LÍSTEK</a>
+    </div>
+    <div class="food-photo"></div>
+  </section>
+
+  <section class="visit-section" id="kontakt">
+    <div class="visit-image"></div>
+    <div class="visit-content">
+      <div class="section-label"><span>04</span><i></i> NAJDEŠ NÁS</div>
+      <p class="eyebrow">DŮM PIVA · VINOHRADY</p>
+      <h2>TAK SE<br/><em>STAV.</em></h2>
+      <p class="visit-address">{site.address}</p>
+
+      <a
+        class="button button-gold"
+        href="https://www.google.com/maps/search/?api=1&query=Americk%C3%A1+43+Praha"
+        target="_blank"
+        rel="noreferrer"
+      >NAVIGOVAT K NÁM</a>
+
+      <p>
+        <a class="visit-phone" href="tel:+420722752642">722 752 642</a>
+        <a class="visit-instagram" href="https://www.instagram.com/dum_piva/" target="_blank" rel="noreferrer">INSTAGRAM</a>
+      </p>
+    </div>
+  </section>
 </BaseLayout>
-/* DUM PIVA — FULL WIDTH TRANSPARENT LOGO */
-
-.hero-logo {
-  position: relative;
-  left: calc((100% - 100vw) / 2);
-  width: 100vw;
-  max-width: none;
-  margin: 0 0 28px;
-  padding: 0;
-  background: transparent;
-  display: block;
-}
-
-.hero-logo img {
-  display: block;
-  width: 100%;
-  max-width: none;
-  height: auto;
-  max-height: none;
-  object-fit: contain;
-}
-
-@media (max-width: 600px) {
-  .hero-logo {
-    margin-bottom: 24px;
-  }
-}
