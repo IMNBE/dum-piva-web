@@ -1132,3 +1132,38 @@ html[lang="en"] [data-lang="cz"] {
 html[lang="en"] [data-lang="en"] {
   display: inline !important;
 }
+
+/* DUM PIVA — FIX LANGUAGE SWITCH CLICKABILITY */
+
+/* Header musí zůstat nad ostatními vrstvami */
+.site-header {
+  position: relative;
+  z-index: 10000;
+}
+
+/* Jazykový přepínač musí být klikací */
+#globalLanguageSwitch {
+  position: relative;
+  z-index: 10001;
+  isolation: isolate;
+  pointer-events: auto;
+}
+
+/* Samotná tlačítka */
+#globalLanguageSwitch .language-button {
+  position: relative;
+  z-index: 10002;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Hero nesmí překrývat ovládací prvky */
+.hero {
+  position: relative;
+  z-index: 0;
+}
+
+.hero-image,
+.hero-shade {
+  pointer-events: none;
+}
