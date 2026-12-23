@@ -103,3 +103,19 @@ const {
   </script>
 </body>
 </html>
+/* DUM PIVA — BILINGUAL NAVIGATION */
+
+.mobile-nav [data-lang="en"],
+.desktop-nav [data-lang="en"] {
+  display: none;
+}
+
+html[lang="en"] .mobile-nav [data-lang="cz"],
+html[lang="en"] .desktop-nav [data-lang="cz"] {
+  display: none;
+}
+
+html[lang="en"] .mobile-nav [data-lang="en"],
+html[lang="en"] .desktop-nav [data-lang="en"] {
+  display: inline;
+}
