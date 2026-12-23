@@ -1118,3 +1118,17 @@ html[lang="cs"] .desktop-nav [data-lang="cz"],
 html[lang="en"] .desktop-nav [data-lang="en"] {
   display: inline !important;
 }
+
+/* DUM PIVA — HOMEPAGE LANGUAGE VISIBILITY */
+
+html:not([lang="en"]) [data-lang="en"] {
+  display: none !important;
+}
+
+html[lang="en"] [data-lang="cz"] {
+  display: none !important;
+}
+
+html[lang="en"] [data-lang="en"] {
+  display: inline !important;
+}
