@@ -57,12 +57,29 @@ const {
     </button>
   </header>
 
-    <nav class="mobile-nav">
-  <a href="/#jidlo">Jídlo</a>
-  <a href="/menu">Nápojový lístek</a>
-  <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">Piva</a>
-  <a href="/#kontakt">Kontakt</a>
+    
+<nav class="mobile-nav">
+  <a href="/#jidlo">
+    <span data-lang="cz">Jídlo</span>
+    <span data-lang="en">Food</span>
+  </a>
+
+  <a href="/menu">
+    <span data-lang="cz">Nápojový lístek</span>
+    <span data-lang="en">Drinks menu</span>
+  </a>
+
+  <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">
+    <span data-lang="cz">Piva</span>
+    <span data-lang="en">Beers</span>
+  </a>
+
+  <a href="/#kontakt">
+    <span data-lang="cz">Kontakt</span>
+    <span data-lang="en">Contact</span>
+  </a>
 </nav>
+
 
   <main>
     <slot />
@@ -100,3 +117,20 @@ const {
   </script>
 </body>
 </html>
+
+/* DUM PIVA — BILINGUAL NAVIGATION */
+
+.mobile-nav [data-lang="en"],
+.desktop-nav [data-lang="en"] {
+  display: none;
+}
+
+html[lang="en"] .mobile-nav [data-lang="cz"],
+html[lang="en"] .desktop-nav [data-lang="cz"] {
+  display: none;
+}
+
+html[lang="en"] .mobile-nav [data-lang="en"],
+html[lang="en"] .desktop-nav [data-lang="en"] {
+  display: inline;
+}
