@@ -158,8 +158,13 @@ padding:42px 6.5vw;display:flex;justify-content:space-between;align-items:end
 .feature-number{font-size:170px;margin:38px 0 20px}
 .food-copy{padding:75px 8vw}
 .food-copy h2{margin:38px 0 22px}
-.food-photo{min-height:340px}
-.visit-section{padding:80px 8vw;min-height:650px}
+.food-photo {
+  background-image: url('/dum-piva-burger.jpg');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: grayscale(10%) brightness(90%);
+}.visit-section{padding:80px 8vw;min-height:650px}
 .site-footer{padding:32px 6vw;align-items:start;gap:25px;flex-direction:column}
 .footer-meta{flex-wrap:wrap;gap:12px 24px}
 .menu-hero{padding:65px 8vw 48px}
