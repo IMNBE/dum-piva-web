@@ -1137,3 +1137,67 @@ html[lang="en"] [data-lang="en"] {
     font-size: 8px;
   }
 }
+
+/* =========================================
+   DŮM PIVA — MOBILE MENU FLOW FIX
+   ========================================= */
+
+@media (max-width: 800px) {
+  .mobile-nav {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    z-index: 30 !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0;
+    box-sizing: border-box;
+
+    display: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+
+    padding: 18px 6vw 22px;
+    background: #090909;
+    border-bottom: 1px solid #514633;
+  }
+
+  .mobile-nav.is-open {
+    display: grid !important;
+  }
+
+  .mobile-nav a {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+    min-height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 8px;
+    box-sizing: border-box;
+
+    background: #090909;
+    color: #d0b77f;
+    border: 1px solid #514633;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .mobile-nav a:active,
+  .mobile-nav a:hover,
+  .mobile-nav a:focus-visible {
+    background: #b49a66;
+    color: #080807;
+    border-color: #b49a66;
+  }
+}
+
+/* iPHONE LANDSCAPE */
+@media (max-width: 1100px) and (orientation: landscape) {
+  .mobile-nav {
+    top: auto !important;
+  }
+}
