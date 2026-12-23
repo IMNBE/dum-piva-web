@@ -170,7 +170,7 @@ if (page) {
         item.classList.toggle('active', active);
         item.setAttribute('aria-pressed', String(active));
       });
-      document.documentElement.lang = language;
+      document.documentElement.lang = language === 'en' ? 'en' : 'cs';
     });
   });
 }
