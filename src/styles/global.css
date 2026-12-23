@@ -84,15 +84,12 @@ filter:grayscale(40%) brightness(.72)
 .food-section{display:grid;grid-template-columns:1fr 1fr;min-height:590px;background:#0a0a09}
 .food-copy{padding:105px 8vw 90px 11vw;align-self:center}
 .food-copy h2{margin:55px 0 25px;font-size:clamp(42px,5.5vw,75px)}
-.food-photo{
-background:url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=85') center/cover;
-filter:grayscale(38%) brightness(.68)
-}
-.visit-section{min-height:650px;position:relative;display:flex;align-items:center;padding:100px 11vw;overflow:hidden}
-.visit-image{
-position:absolute;inset:0;
-background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=85') center/cover;
-filter:grayscale(100%) brightness(.35)
+.food-photo {
+  background-image: url('/dum-piva-burger.jpg');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: grayscale(10%) brightness(90%);
 }
 .visit-section:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#030303,rgba(3,3,3,.84) 45%,rgba(3,3,3,.35))}
 .visit-content{position:relative;z-index:1;max-width:560px}
