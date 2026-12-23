@@ -153,23 +153,4 @@ const drinkPrice = (item, lang) =>
   <span data-lang="en">Prices and availability may change. Please ask our staff for allergen information.</span>
 </p>
 </main>
-<script>
-const page = document.querySelector('#menuPage');
-if (page) {
-  const buttons = page.querySelectorAll('.language-button');
-  buttons.forEach((button) => {
-    button.addEventListener('click', () => {
-      const language = button.dataset.language;
-      page.classList.toggle('lang-en', language === 'en');
-      page.classList.toggle('lang-cz', language === 'cz');
-      buttons.forEach((item) => {
-        const active = item === button;
-        item.classList.toggle('active', active);
-        item.setAttribute('aria-pressed', String(active));
-      });
-      document.documentElement.lang = language === 'en' ? 'en' : 'cs';
-    });
-  });
-}
-</script>
 </BaseLayout>
