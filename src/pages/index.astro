@@ -75,3 +75,30 @@ import site from '../data/site.json';
   </div>
 </section>
 </BaseLayout>
+/* DUM PIVA — FULL WIDTH TRANSPARENT LOGO */
+
+.hero-logo {
+  position: relative;
+  left: calc((100% - 100vw) / 2);
+  width: 100vw;
+  max-width: none;
+  margin: 0 0 28px;
+  padding: 0;
+  background: transparent;
+  display: block;
+}
+
+.hero-logo img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .hero-logo {
+    margin-bottom: 24px;
+  }
+}
