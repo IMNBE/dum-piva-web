@@ -1074,3 +1074,26 @@ html[lang="en"] .mobile-nav [data-lang="en"],
 html[lang="en"] .desktop-nav [data-lang="en"] {
   display: inline;
 }
+/* DUM PIVA — GLOBAL BILINGUAL NAVIGATION FIX */
+
+/* Default Czech */
+html[lang="cs"] .mobile-nav [data-lang="en"],
+html[lang="cs"] .desktop-nav [data-lang="en"] {
+  display: none !important;
+}
+
+html[lang="cs"] .mobile-nav [data-lang="cz"],
+html[lang="cs"] .desktop-nav [data-lang="cz"] {
+  display: inline !important;
+}
+
+/* English */
+html[lang="en"] .mobile-nav [data-lang="cz"],
+html[lang="en"] .desktop-nav [data-lang="cz"] {
+  display: none !important;
+}
+
+html[lang="en"] .mobile-nav [data-lang="en"],
+html[lang="en"] .desktop-nav [data-lang="en"] {
+  display: inline !important;
+}
