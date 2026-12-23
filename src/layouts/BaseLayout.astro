@@ -94,6 +94,7 @@ const {
     </div>
   </footer>
 
+  
   <script>
     const toggle = document.querySelector('.mobile-menu-toggle');
     const nav = document.querySelector('.mobile-nav');
@@ -103,40 +104,29 @@ const {
       toggle.setAttribute('aria-expanded', String(open));
       toggle.textContent = open ? '×' : '☰';
     });
-  <script>
-  const toggle = document.querySelector('.mobile-menu-toggle');
-  const nav = document.querySelector('.mobile-nav');
 
-  toggle?.addEventListener('click', () => {
-    const open = nav?.classList.toggle('is-open') ?? false;
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.textContent = open ? '×' : '☰';
-  });
+    const languageButtons = document.querySelectorAll('[data-site-language]');
 
-  const languageButtons = document.querySelectorAll('[data-site-language]');
+    function setSiteLanguage(language) {
+      document.documentElement.lang = language;
 
-  function setSiteLanguage(language) {
-    document.documentElement.lang = language;
+      document.querySelectorAll('.language-button').forEach((button) => {
+        const active = button.dataset.siteLanguage === language;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
 
-    document.querySelectorAll('.language-button').forEach((button) => {
-      const active = button.dataset.siteLanguage === language;
-      button.classList.toggle('active', active);
-      button.setAttribute('aria-pressed', String(active));
-    });
+      const menuPage = document.querySelector('#menuPage');
 
-    const menuPage = document.querySelector('#menuPage');
-
-    if (menuPage) {
-      menuPage.classList.toggle('lang-en', language === 'en');
-      menuPage.classList.toggle('lang-cz', language === 'cs');
+      if (menuPage) {
+        menuPage.classList.toggle('lang-en', language === 'en');
+        menuPage.classList.toggle('lang-cz', language === 'cs');
+      }
     }
-  }
 
-  languageButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      setSiteLanguage(button.dataset.siteLanguage);
+    languageButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        setSiteLanguage(button.dataset.siteLanguage);
+      });
     });
-  });
-</script>
-</body>
-</html>
+  </script>
