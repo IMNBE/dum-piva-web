@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import site from '../data/site.json';
@@ -17,17 +18,32 @@ import site from '../data/site.json';
       </div>
 
       <p class="eyebrow"><b></b> PRAHA · VINOHRADY · AMERICKÁ 43</p>
-      <p class="hero-kicker">MÍSTO PRO DOBRÉ CHVÍLE</p>
 
-      <h1>SVĚT<br/><em>DOBRÉHO</em><br/>PIVA.</h1>
+      <p class="hero-kicker">
+        <span data-lang="cz">MÍSTO PRO DOBRÉ CHVÍLE</span>
+        <span data-lang="en">A PLACE FOR GOOD TIMES</span>
+      </p>
+
+      <h1>
+        <span data-lang="cz">SVĚT<br/><em>DOBRÉHO</em><br/>PIVA.</span>
+        <span data-lang="en">A WORLD<br/><em>OF GREAT</em><br/>BEER.</span>
+      </h1>
 
       <p class="hero-lead">
-        30 piv na čepu. Poctivé jídlo. Atmosféra, která má svůj charakter.
+        <span data-lang="cz">30 piv na čepu. Poctivé jídlo. Atmosféra, která má svůj charakter.</span>
+        <span data-lang="en">30 beers on tap. Honest food. An atmosphere with its own character.</span>
       </p>
 
       <div class="hero-actions">
-        <a class="button button-gold" href="/menu">PROHLÉDNOUT MENU</a>
-        <a class="scroll-link" href="#pivo">PROZKOUMAT DŮM ↓</a>
+        <a class="button button-gold" href="/menu">
+          <span data-lang="cz">PROHLÉDNOUT MENU</span>
+          <span data-lang="en">EXPLORE OUR MENU</span>
+        </a>
+
+        <a class="scroll-link" href="#pivo">
+          <span data-lang="cz">PROZKOUMAT DŮM ↓</span>
+          <span data-lang="en">EXPLORE THE HOUSE ↓</span>
+        </a>
       </div>
     </div>
 
@@ -36,43 +52,105 @@ import site from '../data/site.json';
   </section>
 
   <section class="manifesto section-wrap">
-    <div class="section-label"><span>01</span><i></i> NÁŠ PŘÍSTUP</div>
+    <div class="section-label">
+      <span>01</span><i></i>
+      <span data-lang="cz">NÁŠ PŘÍSTUP</span>
+      <span data-lang="en">OUR APPROACH</span>
+    </div>
+
     <div class="manifesto-grid">
-      <h2>VÍC NEŽ JEN<br/><em>DALŠÍ PIVNICE.</em></h2>
+      <h2>
+        <span data-lang="cz">VÍC NEŽ JEN<br/><em>DALŠÍ PIVNICE.</em></span>
+        <span data-lang="en">MORE THAN<br/><em>JUST A PUB.</em></span>
+      </h2>
+
       <div class="manifesto-copy">
-        <p>Věříme v dobré pivo, poctivé jídlo a místa, kde se lidé potkávají. Bez zbytečných řečí. S chutí, která zůstane.</p>
-        <a class="line-link" href="/menu">POZNEJ NAŠI NABÍDKU</a>
+        <p>
+          <span data-lang="cz">Věříme v dobré pivo, poctivé jídlo a místa, kde se lidé potkávají. Bez zbytečných řečí. S chutí, která zůstane.</span>
+          <span data-lang="en">We believe in great beer, honest food and places where people come together. No unnecessary fuss. Just a taste that stays with you.</span>
+        </p>
+
+        <a class="line-link" href="/menu">
+          <span data-lang="cz">POZNEJ NAŠI NABÍDKU</span>
+          <span data-lang="en">DISCOVER OUR MENU</span>
+        </a>
       </div>
     </div>
   </section>
 
   <section class="feature-section" id="pivo">
     <div class="feature-photo"></div>
+
     <div class="feature-copy">
-      <div class="section-label"><span>02</span><i></i> NA ČEPU</div>
+      <div class="section-label">
+        <span>02</span><i></i>
+        <span data-lang="cz">NA ČEPU</span>
+        <span data-lang="en">ON TAP</span>
+      </div>
+
       <p class="feature-number">30</p>
-      <h2>PIV.<br/><em>KAŽDÉ S CHARAKTEREM.</em></h2>
-      <p>Od poctivých ležáků až po pivní speciály. Objevuj nové chutě a najdi si svého favorita.</p>
-      <a class="line-link" href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">PIVNÍ LÍSTEK</a>
+
+      <h2>
+        <span data-lang="cz">PIV.<br/><em>KAŽDÉ S CHARAKTEREM.</em></span>
+        <span data-lang="en">BEERS.<br/><em>EACH WITH CHARACTER.</em></span>
+      </h2>
+
+      <p>
+        <span data-lang="cz">Od poctivých ležáků až po pivní speciály. Objevuj nové chutě a najdi si svého favorita.</span>
+        <span data-lang="en">From traditional lagers to unique craft specials. Discover new flavours and find your favourite.</span>
+      </p>
+
+      <a class="line-link" href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">
+        <span data-lang="cz">PIVNÍ LÍSTEK</span>
+        <span data-lang="en">BEER SELECTION</span>
+      </a>
     </div>
   </section>
 
   <section class="food-section" id="jidlo">
     <div class="food-copy">
-      <div class="section-label"><span>03</span><i></i> Z NAŠÍ KUCHYNĚ</div>
-      <h2>POCTIVĚ.<br/><em>BEZ ZKRATEK.</em></h2>
-      <p>Hospodské klasiky, burgery, saláty a jídla, která k dobrému pivu prostě patří.</p>
-      <a class="line-link" href="/menu#jidlo">JÍDELNÍ LÍSTEK</a>
+      <div class="section-label">
+        <span>03</span><i></i>
+        <span data-lang="cz">Z NAŠÍ KUCHYNĚ</span>
+        <span data-lang="en">FROM OUR KITCHEN</span>
+      </div>
+
+      <h2>
+        <span data-lang="cz">POCTIVĚ.<br/><em>BEZ ZKRATEK.</em></span>
+        <span data-lang="en">MADE RIGHT.<br/><em>NO SHORTCUTS.</em></span>
+      </h2>
+
+      <p>
+        <span data-lang="cz">Hospodské klasiky, burgery, saláty a jídla, která k dobrému pivu prostě patří.</span>
+        <span data-lang="en">Pub classics, burgers, salads and dishes that simply belong with a great beer.</span>
+      </p>
+
+      <a class="line-link" href="/menu#jidlo">
+        <span data-lang="cz">JÍDELNÍ LÍSTEK</span>
+        <span data-lang="en">FOOD MENU</span>
+      </a>
     </div>
+
     <div class="food-photo"></div>
   </section>
 
   <section class="visit-section" id="kontakt">
     <div class="visit-image"></div>
+
     <div class="visit-content">
-      <div class="section-label"><span>04</span><i></i> NAJDEŠ NÁS</div>
+      <div class="section-label">
+        <span>04</span><i></i>
+        <span data-lang="cz">NAJDEŠ NÁS</span>
+        <span data-lang="en">FIND US</span>
+      </div>
+
       <p class="eyebrow">DŮM PIVA · VINOHRADY</p>
-      <h2>TAK SE<br/><em>STAV.</em></h2>
+
+      <h2>
+        <span data-lang="cz">TAK SE<br/><em>STAV.</em></span>
+        <span data-lang="en">COME<br/><em>ON IN.</em></span>
+      </h2>
+
       <p class="visit-address">{site.address}</p>
 
       <a
@@ -80,7 +158,10 @@ import site from '../data/site.json';
         href="https://www.google.com/maps/search/?api=1&query=Americk%C3%A1+43+Praha"
         target="_blank"
         rel="noreferrer"
-      >NAVIGOVAT K NÁM</a>
+      >
+        <span data-lang="cz">NAVIGOVAT K NÁM</span>
+        <span data-lang="en">GET DIRECTIONS</span>
+      </a>
 
       <p>
         <a class="visit-phone" href="tel:+420722752642">722 752 642</a>
