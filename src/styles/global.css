@@ -962,3 +962,99 @@ padding:42px 6.5vw;display:flex;justify-content:space-between;align-items:end
     width: 100vw;
   }
 }
+/* =========================================
+   DUM PIVA — RESPONSIVE NAVIGATION
+   PORTRAIT + LANDSCAPE
+   ========================================= */
+
+@media (max-width: 1100px) {
+
+  .desktop-nav,
+  .header-cta {
+    display: none !important;
+  }
+
+  .mobile-menu-toggle {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    border: 1px solid #766344;
+    background: transparent;
+    color: #d0b77f;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+
+  .mobile-nav {
+    display: none;
+    position: absolute;
+    z-index: 99;
+    top: 72px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    padding: 18px 6vw 22px;
+    background: #090909;
+    border-bottom: 1px solid #292929;
+  }
+
+  .mobile-nav.is-open {
+    display: grid;
+  }
+
+  .mobile-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 58px;
+    padding: 12px 8px;
+    box-sizing: border-box;
+    border: 1px solid #514633;
+    background: #090909;
+    color: #d0b77f;
+    text-align: center;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: .1em;
+    transition:
+      background .25s ease,
+      color .25s ease,
+      border-color .25s ease;
+  }
+
+  .mobile-nav a:hover,
+  .mobile-nav a:focus-visible,
+  .mobile-nav a:active {
+    background: #b49a66;
+    color: #080807;
+    border-color: #b49a66;
+  }
+}
+
+/* LANDSCAPE — iPHONE */
+
+@media (max-width: 1100px) and (orientation: landscape) {
+
+  .site-header {
+    height: 64px;
+  }
+
+  .mobile-nav {
+    top: 64px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 12px 6vw 16px;
+  }
+
+  .mobile-nav a {
+    min-height: 48px;
+    padding: 9px;
+  }
+}
