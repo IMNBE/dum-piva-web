@@ -30,14 +30,27 @@ const {
     </a>
 
     <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="/#jidlo"><span data-lang="cz">JÍDLO</span><span data-lang="en">FOOD</span></a>
-      <a href="/menu"><span data-lang="cz">NÁPOJOVÝ LÍSTEK</span><span data-lang="en">DRINKS MENU</span></a>
-      <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer"><span data-lang="cz">PIVA</span><span data-lang="en">BEERS</span></a>
-      <a href="/#kontakt"><span data-lang="cz">KONTAKT</span><span data-lang="en">CONTACT</span></a>
+      <a href="/menu#jidlo">
+        <span data-lang="cz">JÍDLO</span>
+        <span data-lang="en">FOOD</span>
+      </a>
+      <a href="/drinks">
+        <span data-lang="cz">NÁPOJOVÝ LÍSTEK</span>
+        <span data-lang="en">DRINKS MENU</span>
+      </a>
+      <a href="/drinks#pivo">
+        <span data-lang="cz">PIVA</span>
+        <span data-lang="en">BEERS</span>
+      </a>
+      <a href="/#kontakt">
+        <span data-lang="cz">KONTAKT</span>
+        <span data-lang="en">CONTACT</span>
+      </a>
     </nav>
 
-    <a class="header-cta" href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer">
-      OTEVŘÍT MENU
+    <a class="header-cta" href="/drinks">
+      <span data-lang="cz">OTEVŘÍT MENU</span>
+      <span data-lang="en">OPEN MENU</span>
     </a>
 
     <button class="mobile-menu-toggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false">☰</button>
@@ -49,10 +62,22 @@ const {
   </div>
 
   <nav class="mobile-nav">
-    <a href="/#jidlo"><span data-lang="cz">Jídlo</span><span data-lang="en">Food</span></a>
-    <a href="/menu"><span data-lang="cz">Nápojový lístek</span><span data-lang="en">Drinks menu</span></a>
-    <a href="https://dumpiva-menu.netlify.app" target="_blank" rel="noreferrer"><span data-lang="cz">Piva</span><span data-lang="en">Beers</span></a>
-    <a href="/#kontakt"><span data-lang="cz">Kontakt</span><span data-lang="en">Contact</span></a>
+    <a href="/menu#jidlo">
+      <span data-lang="cz">Jídlo</span>
+      <span data-lang="en">Food</span>
+    </a>
+    <a href="/drinks">
+      <span data-lang="cz">Nápojový lístek</span>
+      <span data-lang="en">Drinks menu</span>
+    </a>
+    <a href="/drinks#pivo">
+      <span data-lang="cz">Piva</span>
+      <span data-lang="en">Beers</span>
+    </a>
+    <a href="/#kontakt">
+      <span data-lang="cz">Kontakt</span>
+      <span data-lang="en">Contact</span>
+    </a>
   </nav>
 
   <main>
@@ -87,7 +112,9 @@ const {
       menuToggle.textContent = isOpen ? '×' : '☰';
     });
 
-    const languageButtons = document.querySelectorAll('#globalLanguageSwitch [data-site-language]');
+    const languageButtons = document.querySelectorAll(
+      '#globalLanguageSwitch [data-site-language]'
+    );
 
     function setSiteLanguage(language) {
       const selectedLanguage = language === 'en' ? 'en' : 'cs';
