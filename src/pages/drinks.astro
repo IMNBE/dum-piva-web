@@ -1,0 +1,128 @@
+
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import menu from '../data/menu.json';
+
+const drinkCategories = [...new Set(menu.otherDrinks.map((item) => item.category))];
+
+const fmt = (price, lang = 'cz') =>
+  price == null || price === ''
+    ? (lang === 'en' ? 'By type' : 'Dle typu')
+    : `${price} ${lang === 'en' ? 'CZK' : 'Kč'}`;
+
+const drinkPrice = (item, lang) =>
+  item.bottlePrice != null
+    ? `${fmt(item.price, lang)} / ${fmt(item.bottlePrice, lang)}`
+    : fmt(item.price, lang);
+---
+
+<BaseLayout
+  title="Nápoje a piva | Dům Piva"
+  description="Nápojový lístek a nabídka piv v Domě Piva, Americká 43, Praha Vinohrady."
+>
+<main class="menu-page lang-cz" id="menuPage">
+
+  <section class="menu-hero">
+    <p class="eyebrow">
+      <span data-lang="cz">DŮM PIVA · NĚCO DOBRÉHO K PITÍ</span>
+      <span data-lang="en">DŮM PIVA · SOMETHING GOOD TO DRINK</span>
+    </p>
+
+    <h1>
+      <span data-lang="cz">NÁPOJE<br/><em>& PIVA.</em></span>
+      <span data-lang="en">DRINKS<br/><em>& BEERS.</em></span>
+    </h1>
+
+    <p>
+      <span data-lang="cz">30 piv na čepu. Vyber si svůj oblíbený nápoj.</span>
+      <span data-lang="en">30 beers on tap. Find your favourite drink.</span>
+    </p>
+
+    <div class="menu-tabs">
+      <a href="#napoje">
+        <span data-lang="cz">NÁPOJE</span>
+        <span data-lang="en">DRINKS</span>
+      </a>
+      <a href="#pivo">
+        <span data-lang="cz">PIVO</span>
+        <span data-lang="en">BEER</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="menu-section" id="napoje">
+    <div class="section-heading">
+      <p class="eyebrow">
+        <span data-lang="cz">NÁŠ NÁPOJOVÝ LÍSTEK</span>
+        <span data-lang="en">OUR DRINKS SELECTION</span>
+      </p>
+      <h2>
+        <span data-lang="cz">Ostatní <em>nápoje</em></span>
+        <span data-lang="en">Other <em>drinks</em></span>
+      </h2>
+    </div>
+
+    {drinkCategories.map((category) => (
+      <div class="menu-category">
+        <h3>
+          <span data-lang="cz">{category}</span>
+          <span data-lang="en">{menu.otherDrinks.find((item) => item.category === category)?.categoryEn || category}</span>
+        </h3>
+
+        {menu.otherDrinks
+          .filter((item) => item.category === category && item.available)
+          .map((item) => (
+            <article class="menu-item">
+              <div>
+                <h4>
+                  <span data-lang="cz">{item.name}</span>
+                  <span data-lang="en">{item.nameEn || item.name}</span>
+                </h4>
+                {item.description && (
+                  <p>
+                    <span data-lang="cz">{item.description}</span>
+                    <span data-lang="en">{item.descriptionEn || item.description}</span>
+                  </p>
+                )}
+              </div>
+              <strong>
+                <span data-lang="cz">{drinkPrice(item, 'cz')}</span>
+                <span data-lang="en">{drinkPrice(item, 'en')}</span>
+              </strong>
+            </article>
+          ))}
+      </div>
+    ))}
+  </section>
+
+  <section class="menu-section drinks-section" id="pivo">
+    <div class="section-heading">
+      <p class="eyebrow">30 BEERS ON TAP</p>
+      <h2>
+        <span data-lang="cz">Pivní <em>lístek</em></span>
+        <span data-lang="en">Beer <em>menu</em></span>
+      </h2>
+      <p>
+        <span data-lang="cz">Objev naši aktuální nabídku 30 piv na čepu.</span>
+        <span data-lang="en">Explore our current selection of 30 beers on tap.</span>
+      </p>
+
+      <a
+        class="button button-gold beer-menu-button"
+        href="https://dumpiva-menu.netlify.app"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span data-lang="cz">ZOBRAZIT AKTUÁLNÍ NABÍDKU PIV ↗</span>
+        <span data-lang="en">VIEW CURRENT BEER SELECTION ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <p class="menu-note">
+    <span data-lang="cz">Ceny a dostupnost se mohou měnit. Informace vám rádi sdělíme u obsluhy.</span>
+    <span data-lang="en">Prices and availability may change. Please ask our staff for details.</span>
+  </p>
+
+</main>
+</BaseLayout>
